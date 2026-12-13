@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#C2410C">
-  <meta name="description" content="24 जनवरी 2027 को जनेश्वर मिश्र पार्क, लखनऊ में सामाजिक समरसता महायज्ञ का हिस्सा बनें। निःशुल्क सहभागिता पास बनाएं और भेदभाव-मुक्त समाज का संकल्प लें।">
+  <meta name="description" content="एक जाति - एक समाज - एक सनातन। 24 जनवरी 2027 को जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ में राष्ट्रीय हिन्दू रक्षा परिषद द्वारा आयोजित सामाजिक समरसता महायज्ञ में सहभागी बनें। निःशुल्क सहभागिता पास बनाएं – गर्व से कहो, मैं भी सनातनी हूँ!">
   <title>सामाजिक समरसता महायज्ञ 2027 | RHRP</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,6 +41,20 @@
     button, input, select { font: inherit; }
     .wrap { width: min(var(--width), calc(100% - 48px)); margin-inline: auto; }
     .serif { font-family: var(--serif); }
+    .lang-switch { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 2px; padding: 3px; border: 1px solid #fed7aa; border-radius: 999px; background: #fff7ed; }
+    .lang-switch button { min-width: 46px; min-height: 34px; padding: 0 12px; border: 0; border-radius: 999px; background: transparent; color: #9a3412; font: 700 14px/1 var(--sans); cursor: pointer; transition: background .18s ease, color .18s ease; }
+    .lang-switch button:hover { color: var(--orange-dark); }
+    .lang-switch button[aria-pressed="true"] { background: linear-gradient(135deg, var(--orange), var(--orange-dark)); color: #fff; box-shadow: 0 3px 10px rgba(194, 65, 12, .25); }
+    .header-nav a:not(.button) { white-space: nowrap; }
+    html[lang="en"] .brand-name { max-width: 190px; white-space: normal; line-height: 1.3; }
+    .lang-switch button:focus-visible { outline: 3px solid rgba(234, 88, 12, .35); outline-offset: 1px; }
+    @media (min-width: 1051px) and (max-width: 1250px) {
+      .header .header-phone { display: none; }
+    }
+    @media (max-width: 760px) {
+      .header .header-actions { gap: 8px; }
+      .lang-switch button { min-width: 38px; min-height: 30px; padding: 0 9px; font-size: 13px; }
+    }
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -510,24 +524,30 @@
 <body>
   <header class="header">
     <div class="wrap header-inner">
-      <a class="brand" href="#event" aria-label="राष्ट्रीय हिन्दू रक्षा परिषद, आयोजन पृष्ठ">
+      <a class="brand" href="#event" aria-label="राष्ट्रीय हिन्दू रक्षा परिषद" data-i18n-aria="brandAria">
         <img class="brand-logo" src="rhrp-logo.png" alt="राष्ट्रीय हिन्दू रक्षा परिषद">
         <span>
-          <span class="brand-name">राष्ट्रीय हिन्दू रक्षा परिषद</span>
-          <span class="brand-motto">योगक्षेमो नः कल्पताम् • सनातन की रक्षा ही राष्ट्र की रक्षा है</span>
+          <span class="brand-name" data-i18n="brandName">राष्ट्रीय हिन्दू रक्षा परिषद</span>
+          <span class="brand-motto" data-i18n="brandMotto">योगक्षेमो नः कल्पताम् • सनातन की रक्षा ही राष्ट्र की रक्षा है</span>
         </span>
       </a>
-      <nav class="header-nav" aria-label="मुख्य अनुभाग">
-        <a href="#event">आयोजन</a>
-        <a href="#pillars">मुख्य स्तम्भ</a>
-        <a href="#contact">संपर्क</a>
+      <nav class="header-nav" aria-label="मुख्य अनुभाग" data-i18n-aria="navAria">
+        <a href="#event" data-i18n="navEvent">आयोजन</a>
+        <a href="#purpose" data-i18n="navPurpose">उद्देश्य</a>
+        <a href="#pillars" data-i18n="navPillars">मुख्य स्तम्भ</a>
+        <a href="#participate" data-i18n="navParticipate">सहभागिता</a>
+        <a href="#contact" data-i18n="navContact">संपर्क</a>
       </nav>
       <div class="header-actions">
-        <a class="header-phone" href="tel:+917054219977" aria-label="हेल्पलाइन +91 70542 19977 पर कॉल करें">
+        <div class="lang-switch" role="group" aria-label="भाषा चुनें / Choose language">
+          <button type="button" data-lang="hi" lang="hi" aria-pressed="true">हिन्दी</button>
+          <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">EN</button>
+        </div>
+        <a class="header-phone" href="tel:+917054219977" aria-label="हेल्पलाइन +91 70542 19977 पर कॉल करें" data-i18n-aria="phoneAria">
           <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 8.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1Z"/></svg>
           +91 70542 19977
         </a>
-        <a class="button" href="#register">निःशुल्क पंजीकरण <span aria-hidden="true">↗</span></a>
+        <a class="button" href="#register"><span data-i18n="ctaHeader">निःशुल्क पंजीकरण</span> <span aria-hidden="true">↗</span></a>
       </div>
     </div>
   </header>
@@ -536,42 +556,46 @@
     <section class="hero" id="event">
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <div class="hero-badge"><span class="badge-dot" aria-hidden="true"></span>॥ जय सनातन ॥ • 24 जनवरी 2027 • लखनऊ</div>
-          <h1>सामाजिक समरसता <span>महायज्ञ 2027</span></h1>
-          <p class="hero-description">जाति-भेद और ऊँच-नीच से ऊपर उठकर, समान सम्मान और भाईचारे के सूत्र में समाज को जोड़ने का साझा संकल्प। इस परिवर्तन का हिस्सा बनें।</p>
+          <div class="hero-badge"><span class="badge-dot" aria-hidden="true"></span><span data-i18n="heroBadge">॥ जय सनातन ॥ • 24 जनवरी 2027 • लखनऊ</span></div>
+          <h1 data-i18n="heroTitle">सामाजिक समरसता <span>महायज्ञ 2027</span></h1>
+          <p class="hero-description" data-i18n="heroDesc"><strong>एक जाति - एक समाज - एक सनातन</strong><br>जातिगत भेदभाव से मुक्त, संस्कारित, संगठित एवं समरस समाज का निर्माण। आइए, इस महायज्ञ में सहभागी बनें और गर्व से कहें – मैं भी सनातनी हूँ!</p>
           <div class="venue-chip">
             <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-            जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ
+            <span data-i18n="venue">जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ, उत्तर प्रदेश</span>
           </div>
           <div class="event-meta">
             <div class="meta-item">
               <span class="meta-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></span>
-              24 जनवरी 2027 · प्रातः 9:00 बजे
+              <span data-i18n="dateTime">24 जनवरी 2027 · प्रातः 9:00 बजे</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <span data-i18n="organizer">आयोजक – राष्ट्रीय हिन्दू रक्षा परिषद</span>
             </div>
           </div>
           <div class="hero-actions">
-            <a class="button" href="#register">निःशुल्क पंजीकरण करें <span aria-hidden="true">→</span></a>
-            <a class="button button-secondary" href="#pillars">मुख्य स्तम्भ देखें</a>
+            <a class="button" href="#register"><span data-i18n="ctaRegister">निःशुल्क पंजीकरण करें</span> <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#pillars" data-i18n="ctaPillars">मुख्य स्तम्भ देखें</a>
           </div>
-          <div class="countdown" aria-label="महायज्ञ आरंभ होने तक का समय">
-            <p class="countdown-title" id="countdown-title">महायज्ञ आरंभ होने में शेष</p>
+          <div class="countdown" aria-label="महायज्ञ आरंभ होने तक का समय" data-i18n-aria="countdownAria">
+            <p class="countdown-title" id="countdown-title" data-i18n="countdownTitle">महायज्ञ आरंभ होने में शेष</p>
             <div class="countdown-grid">
-              <div class="countdown-unit"><span class="countdown-number" id="cd-days">--</span><span class="countdown-label">दिन</span></div>
-              <div class="countdown-unit"><span class="countdown-number" id="cd-hours">--</span><span class="countdown-label">घंटे</span></div>
-              <div class="countdown-unit"><span class="countdown-number" id="cd-minutes">--</span><span class="countdown-label">मिनट</span></div>
-              <div class="countdown-unit"><span class="countdown-number" id="cd-seconds">--</span><span class="countdown-label">सेकंड</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-days">--</span><span class="countdown-label" data-i18n="cdDays">दिन</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-hours">--</span><span class="countdown-label" data-i18n="cdHours">घंटे</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-minutes">--</span><span class="countdown-label" data-i18n="cdMinutes">मिनट</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-seconds">--</span><span class="countdown-label" data-i18n="cdSeconds">सेकंड</span></div>
             </div>
           </div>
         </div>
 
-        <aside class="register-card" id="register" aria-label="सहभागिता पास पंजीकरण">
+        <aside class="register-card" id="register" aria-label="सहभागिता पास पंजीकरण" data-i18n-aria="registerAria">
           <div class="pass-preview">
             <div class="pass-top">
               <div class="pass-brand">
                 <img class="pass-logo" src="rhrp-logo.png" alt="राष्ट्रीय हिन्दू रक्षा परिषद">
                 <div>
-                  <p class="pass-label">डिजिटल सहभागिता पास</p>
-                  <p class="pass-title">मैं भी सनातनी पास</p>
+                  <p class="pass-label" data-i18n="passLabel">डिजिटल सहभागिता पास</p>
+                  <p class="pass-title" data-i18n="passTitle">मैं भी सनातनी पास</p>
                   <p class="pass-number" id="preview-pass-id">पास संख्या: RHRP-2027-00001</p>
                 </div>
               </div>
@@ -584,52 +608,44 @@
                   <img id="preview-photo" alt="" hidden>
                 </span>
                 <div>
-                  <span class="pass-name-label">सहभागी का नाम</span>
+                  <span class="pass-name-label" data-i18n="passNameLabel">सहभागी का नाम</span>
                   <span class="pass-name" id="preview-name">आपका शुभ नाम</span>
                 </div>
               </div>
               <div>
-                <span class="pass-name-label">जिला · संख्या · श्रेणी</span>
-                <span class="pass-meta" id="preview-meta">लखनऊ · 1 सहभागी · यज्ञोपवीत एवं शिखा संस्कार</span>
+                <span class="pass-name-label" data-i18n="passMetaLabel">जिला · श्रेणी</span>
+                <span class="pass-meta" id="preview-meta">लखनऊ · यज्ञोपवीत एवं शिखा संस्कार</span>
               </div>
             </div>
           </div>
 
           <div class="form-heading">
-            <h2>अपनी सहभागिता दर्ज करें</h2>
-            <p>विवरण भरें और डिजिटल पास का पूर्वावलोकन तुरंत देखें।</p>
+            <h2 data-i18n="formTitle">अपनी सहभागिता दर्ज करें</h2>
+            <p data-i18n="formSub">विवरण भरें और डिजिटल पास का पूर्वावलोकन तुरंत देखें।</p>
           </div>
           <form id="registration-form">
             <div class="form-grid">
               <div class="field field-wide">
-                <label for="full-name">पूरा नाम *</label>
-                <input id="full-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="अपना पूरा नाम लिखें" required>
+                <label for="full-name" data-i18n="lblName">पूरा नाम *</label>
+                <input id="full-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="अपना पूरा नाम लिखें" data-i18n-ph="phName" required>
               </div>
               <div class="field field-wide">
-                <label for="phone">मोबाइल / WhatsApp नंबर *</label>
-                <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required>
-              </div>
-              <div class="field">
-                <label for="district">आपका जिला *</label>
-                <input id="district" name="district" type="text" autocomplete="address-level2" maxlength="60" placeholder="जैसे लखनऊ" required>
-              </div>
-              <div class="field">
-                <label for="participants">सहभागी संख्या</label>
-                <select id="participants" name="participants">
-                  <option value="1 सहभागी">1 सहभागी</option>
-                  <option value="2–4 सहभागी">2–4 सहभागी</option>
-                  <option value="5+ सहभागी">5+ सहभागी / समूह</option>
-                </select>
+                <label for="phone" data-i18n="lblPhone">मोबाइल / WhatsApp नंबर *</label>
+                <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" data-i18n-ph="phPhone" required>
               </div>
               <div class="field field-wide">
-                <label for="category">सहभागिता श्रेणी</label>
+                <label for="district" data-i18n="lblDistrict">आपका जिला *</label>
+                <input id="district" name="district" type="text" autocomplete="address-level2" maxlength="60" placeholder="जैसे लखनऊ" data-i18n-ph="phDistrict" required>
+              </div>
+              <div class="field field-wide">
+                <label for="category" data-i18n="lblCategory">सहभागिता श्रेणी</label>
                 <select id="category" name="category">
-                  <option value="यज्ञोपवीत एवं शिखा संस्कार">यज्ञोपवीत एवं शिखा संस्कार</option>
-                  <option value="स्वयं सेवा">स्वयं सेवा</option>
+                  <option value="यज्ञोपवीत एवं शिखा संस्कार" data-i18n="catSanskar">यज्ञोपवीत एवं शिखा संस्कार</option>
+                  <option value="स्वयं सेवा" data-i18n="catSeva">स्वयं सेवा</option>
                 </select>
               </div>
               <div class="field field-wide">
-                <label for="photo">अपनी फोटो अपलोड करें (Photo) *</label>
+                <label for="photo" data-i18n="lblPhoto">अपनी फोटो अपलोड करें *</label>
                 <div class="photo-field">
                   <span class="photo-frame photo-thumb" aria-hidden="true">
                     <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 16 0v1"/></svg>
@@ -639,68 +655,98 @@
                 </div>
               </div>
             </div>
-            <button class="button submit-button" type="submit">अपना स्थान सुरक्षित करें <span aria-hidden="true">→</span></button>
-            <p class="privacy-note">यह पास पूर्वावलोकन आपके ब्राउज़र में बनता है। अंतिम सहभागिता हेतु विवरण WhatsApp पर भेजें या हेल्पलाइन से संपर्क करें।</p>
+            <button class="button submit-button" type="submit"><span data-i18n="ctaSubmit">अपना स्थान सुरक्षित करें</span> <span aria-hidden="true">→</span></button>
+            <p class="privacy-note" data-i18n="privacyNote">यह पास पूर्वावलोकन आपके ब्राउज़र में बनता है। अंतिम सहभागिता हेतु विवरण WhatsApp पर भेजें या हेल्पलाइन से संपर्क करें।</p>
             <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
           </form>
 
           <section class="pass-result" id="pass-result" aria-labelledby="pass-result-title" hidden>
-            <h3 id="pass-result-title">आपका डिजिटल सहभागिता पास तैयार है</h3>
-            <p class="pass-result-id">पास संख्या: <strong id="result-pass-id"></strong></p>
+            <h3 id="pass-result-title" data-i18n="resultTitle">आपका डिजिटल सहभागिता पास तैयार है</h3>
+            <p class="pass-result-id"><span data-i18n="resultIdLabel">पास संख्या:</span> <strong id="result-pass-id"></strong></p>
             <img class="pass-result-image" id="pass-result-image" alt="आपका डिजिटल सहभागिता पास कार्ड">
             <div class="pass-result-actions">
-              <a class="button" id="download-pass" href="#" download="RHRP-Sahbhagita-Pass.png">पास कार्ड डाउनलोड करें (Download Pass PNG)</a>
-              <button class="button button-whatsapp" id="share-pass" type="button">WhatsApp पर पास भेजें</button>
+              <a class="button" id="download-pass" href="#" download="RHRP-Sahbhagita-Pass.png" data-i18n="ctaDownload">पास कार्ड डाउनलोड करें (PNG)</a>
+              <button class="button button-whatsapp" id="share-pass" type="button" data-i18n="ctaShare">WhatsApp पर पास भेजें</button>
             </div>
-            <p class="pass-result-help">कंप्यूटर पर: पहले पास डाउनलोड करें, फिर WhatsApp चैट में संलग्न करें।<br>सहायता: <a href="tel:+917054219977">+91 70542 19977</a> · <a href="tel:+918354005477">+91 83540 05477</a></p>
+            <p class="pass-result-help"><span data-i18n="resultHelp">कंप्यूटर पर: पहले पास डाउनलोड करें, फिर WhatsApp चैट में संलग्न करें।<br>सहायता:</span> <a href="tel:+917054219977">+91 70542 19977</a> · <a href="tel:+918354005477">+91 83540 05477</a></p>
           </section>
         </aside>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="आयोजन के प्रमुख आयाम">
+    <section class="trust-strip" aria-label="आयोजन के प्रमुख आयाम" data-i18n-aria="trustAria">
       <div class="wrap trust-grid">
         <article class="trust-card">
           <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
-          <span><span class="trust-value">20,000+</span><span class="trust-caption">सहभागिता लक्ष्य</span></span>
+          <span><span class="trust-value">20,000+</span><span class="trust-caption" data-i18n="trust1">लोगों की सहभागिता का लक्ष्य</span></span>
         </article>
         <article class="trust-card">
           <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
-          <span><span class="trust-value">5,000+</span><span class="trust-caption">सक्रिय कार्यकर्ता</span></span>
+          <span><span class="trust-value">5,000+</span><span class="trust-caption" data-i18n="trust2">सक्रिय कार्यकर्ता</span></span>
         </article>
         <article class="trust-card">
           <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
-          <span><span class="trust-value">वैदिक यज्ञोपवीत</span><span class="trust-caption">व शिखा संस्कार</span></span>
+          <span><span class="trust-value" data-i18n="trust3v">यज्ञोपवीत संस्कार</span><span class="trust-caption" data-i18n="trust3c">एवं शिखा संस्कार</span></span>
         </article>
         <article class="trust-card">
           <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M18 8v6m-3-3h6"/></svg></span>
-          <span><span class="trust-value">जाति-भेद मुक्त समाज</span><span class="trust-caption">एकता और समानता का संकल्प</span></span>
+          <span><span class="trust-value" data-i18n="trust4v">संघे शक्ति कलियुगे !</span><span class="trust-caption" data-i18n="trust4c">संगठन में ही शक्ति है</span></span>
         </article>
       </div>
     </section>
 
-    <section class="section pillars-section" id="pillars">
+    <section class="section event-info-section" id="purpose" aria-labelledby="purpose-title">
       <div class="wrap">
         <div class="section-heading">
-          <span class="eyebrow">समानता से समरसता तक</span>
-          <h2>मुख्य स्तम्भ</h2>
-          <p>आस्था, संस्कार, सेवा और परस्पर सम्मान के साथ समाज को जोड़ने की दिशा में हमारे साझा प्रयास।</p>
+          <span class="eyebrow" data-i18n="purposeEyebrow">क्यों, किसलिए और किसके लिए?</span>
+          <h2 id="purpose-title" data-i18n="purposeTitle">सामाजिक समरसता महायज्ञ का उद्देश्य</h2>
+          <p data-i18n="purposeIntro">राष्ट्रीय हिन्दू रक्षा परिषद द्वारा आयोजित यह महायज्ञ जातिगत एवं सामाजिक विभाजन से ऊपर उठकर एक संगठित, संस्कारित और समरस सनातन समाज के निर्माण का जन-संकल्प है।</p>
+        </div>
+        <div class="event-info-grid">
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></span>
+            <p class="event-info-label" data-i18n="why1Label">क्यों?</p>
+            <h3 data-i18n="why1Title">भेदभाव से ऊपर उठने के लिए</h3>
+            <p data-i18n="why1Text">जाति, ऊँच-नीच और सामाजिक विभाजन ने समाज को कमजोर किया है। इन दीवारों को मिटाकर सनातन समाज को फिर से एक सूत्र में जोड़ना आवश्यक है।</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
+            <p class="event-info-label" data-i18n="why2Label">किसलिए?</p>
+            <h3 data-i18n="why2Title">एकता, सम्मान और जागरण</h3>
+            <p data-i18n="why2Text">परस्पर सम्मान, सामाजिक एकता और सांस्कृतिक जागरण के माध्यम से भेदभाव मुक्त, शिक्षित एवं संस्कारित समाज का निर्माण।</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <p class="event-info-label" data-i18n="why3Label">किसके लिए?</p>
+            <h3 data-i18n="why3Title">प्रत्येक सनातनी के लिए</h3>
+            <p data-i18n="why3Text">समाज के हर वर्ग, हर परिवार, युवा शक्ति और मातृशक्ति के लिए – ताकि हर व्यक्ति समान गरिमा के साथ सनातन परिवार का हिस्सा बने।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pillars-section" id="pillars" aria-labelledby="pillars-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="pillarsEyebrow">एक जाति - एक समाज - एक सनातन</span>
+          <h2 id="pillars-title" data-i18n="pillarsTitle">मुख्य स्तम्भ</h2>
+          <p data-i18n="pillarsIntro">संस्कार, संत-मार्गदर्शन और सनातनी पहचान – इन्हीं आधारों पर समरस समाज का निर्माण।</p>
         </div>
         <div class="pillar-grid">
           <article class="pillar-card">
-            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1"/></svg></span>
-            <h3>एक जाति, एक समाज, एक सनातन</h3>
-            <p>जाति-भेद से ऊपर, प्रत्येक व्यक्ति के सम्मान और भाईचारे का साझा संकल्प।</p>
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
+            <h3 data-i18n="pillar1Title">यज्ञोपवीत संस्कार एवं शिखा संस्कार</h3>
+            <p data-i18n="pillar1Text">बिना किसी जातिगत भेदभाव के, आचार्यों द्वारा वैदिक विधि-विधान से यज्ञोपवीत एवं शिखा संस्कार – सनातन संस्कारों पर सबका समान अधिकार।</p>
           </article>
           <article class="pillar-card">
-            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
-            <h3>यज्ञोपवीत एवं शिखा संस्कार</h3>
-            <p>यज्ञोपवीत एवं शिखा संस्कारों के लिए आचार्य-मार्गदर्शित वैदिक व्यवस्था।</p>
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+            <h3 data-i18n="pillar2Title">संत-महात्माओं एवं विद्वानों का मार्गदर्शन</h3>
+            <p data-i18n="pillar2Text">पूज्य संत-महात्माओं एवं विद्वानों के आशीर्वचन और मार्गदर्शन से समरसता, संस्कार और सनातन मूल्यों का संदेश।</p>
           </article>
           <article class="pillar-card">
             <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg></span>
-            <h3>“मैं भी सनातनी” जन-अभियान</h3>
-            <p>परिवारों और युवाओं की सहभागिता से सांस्कृतिक एकता का जन-संदेश।</p>
+            <h3 data-i18n="pillar3Title">“मैं भी सनातनी !” विशेष सामाजिक अभियान</h3>
+            <p data-i18n="pillar3Text">जाति-सूचक उपनाम या शब्दों के स्थान पर स्वेच्छा से “सनातनी” अपनाने का आह्वान। गर्व से कहो – मैं भी सनातनी हूँ!</p>
           </article>
         </div>
       </div>
@@ -709,28 +755,73 @@
     <section class="section event-info-section" id="highlights" aria-labelledby="highlights-title">
       <div class="wrap">
         <div class="section-heading">
-          <span class="eyebrow">सहभागिता की रूपरेखा</span>
-          <h2 id="highlights-title">आयोजन की मुख्य बातें</h2>
-          <p>एक दिन का आयोजन, जिसमें सामूहिक संकल्प, समरस सहभागिता और वैदिक परंपराओं को स्थान दिया गया है।</p>
+          <span class="eyebrow" data-i18n="pledgesEyebrow">सामाजिक समरसता के संकल्प</span>
+          <h2 id="highlights-title" data-i18n="pledgesTitle">समरस समाज के छह संकल्प</h2>
+          <p data-i18n="pledgesIntro">महायज्ञ में सहभागी प्रत्येक व्यक्ति इन संकल्पों के साथ समाज को जोड़ने का व्रत लेगा।</p>
         </div>
         <div class="event-info-grid">
           <article class="event-info-card">
-            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-            <p class="event-info-label">स्थान और समय</p>
-            <h3>जनेश्वर मिश्र पार्क</h3>
-            <p>गोमती नगर, लखनऊ<br>24 जनवरी 2027 · प्रातः 9:00 बजे</p>
-          </article>
-          <article class="event-info-card">
             <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 8v6m-3-3h6"/></svg></span>
-            <p class="event-info-label">सबका स्वागत</p>
-            <h3>समरस सहभागिता</h3>
-            <p>समाज के सभी वर्गों और परिवारों के लिए समान गरिमा के साथ जुड़ने का अवसर।</p>
+            <p class="event-info-label" data-i18n="pledge1Label">संकल्प 1</p>
+            <h3 data-i18n="pledge1Title">भेदभाव मुक्त समाज</h3>
+            <p data-i18n="pledge1Text">जाति, ऊँच-नीच और छुआछूत से मुक्त, समानता और भाईचारे पर आधारित समाज।</p>
           </article>
           <article class="event-info-card">
-            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
-            <p class="event-info-label">संस्कार व्यवस्था</p>
-            <h3>वैदिक परंपराएँ</h3>
-            <p>यज्ञोपवीत एवं शिखा संस्कार के इच्छुक सहभागियों के लिए मार्गदर्शन उपलब्ध रहेगा।</p>
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span>
+            <p class="event-info-label" data-i18n="pledge2Label">संकल्प 2</p>
+            <h3 data-i18n="pledge2Title">शिक्षित एवं संस्कारित समाज</h3>
+            <p data-i18n="pledge2Text">शिक्षा और सनातन संस्कारों के माध्यम से जागरूक एवं चरित्रवान पीढ़ी का निर्माण।</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8Z"/></svg></span>
+            <p class="event-info-label" data-i18n="pledge3Label">संकल्प 3</p>
+            <h3 data-i18n="pledge3Title">सामाजिक सहयोग</h3>
+            <p data-i18n="pledge3Text">सुख-दुःख में एक-दूसरे का साथ, सेवा और परस्पर सहयोग की भावना।</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></span>
+            <p class="event-info-label" data-i18n="pledge4Label">संकल्प 4</p>
+            <h3 data-i18n="pledge4Title">युवा शक्ति</h3>
+            <p data-i18n="pledge4Text">युवाओं को समरसता, सेवा और राष्ट्र-निर्माण के कार्यों में अग्रणी भूमिका के लिए प्रेरित करना।</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 16 0v1"/></svg></span>
+            <p class="event-info-label" data-i18n="pledge5Label">संकल्प 5</p>
+            <h3 data-i18n="pledge5Title">मातृशक्ति का सम्मान</h3>
+            <p data-i18n="pledge5Text">परिवार और समाज में मातृशक्ति की गरिमा, सुरक्षा एवं सहभागिता को सर्वोच्च स्थान।</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/></svg></span>
+            <p class="event-info-label" data-i18n="pledge6Label">संकल्प 6</p>
+            <h3 data-i18n="pledge6Title">सनातनी पहचान</h3>
+            <p data-i18n="pledge6Text">जाति से पहले सनातन – “एक जाति - एक समाज - एक सनातन” की पहचान को गर्व से अपनाना।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pillars-section" id="participate" aria-labelledby="participate-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow" data-i18n="partEyebrow">संघे शक्ति कलियुगे !</span>
+          <h2 id="participate-title" data-i18n="partTitle">आप कैसे सहभागी बन सकते हैं?</h2>
+          <p data-i18n="partIntro">20 हजार से अधिक लोगों की सहभागिता का लक्ष्य – आपकी उपस्थिति और सहयोग से ही यह महायज्ञ सफल होगा।</p>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></span>
+            <h3 data-i18n="part1Title">पंजीकरण कर उपस्थित हों</h3>
+            <p data-i18n="part1Text">निःशुल्क पंजीकरण कर अपना डिजिटल सहभागिता पास बनाएं और 24 जनवरी 2027 को सपरिवार जनेश्वर मिश्र पार्क, लखनऊ पधारें।</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
+            <h3 data-i18n="part2Title">संस्कार अथवा स्वयं सेवा</h3>
+            <p data-i18n="part2Text">यज्ञोपवीत एवं शिखा संस्कार में सम्मिलित हों, या स्वयं सेवक के रूप में आयोजन की व्यवस्थाओं में सहयोग करें।</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+            <h3 data-i18n="part3Title">समाज को जोड़ें</h3>
+            <p data-i18n="part3Text">अपने परिवार, मित्रों और समाज के लोगों को “मैं भी सनातनी !” अभियान से जोड़ें और यह संदेश WhatsApp पर साझा करें।</p>
           </article>
         </div>
       </div>
@@ -739,26 +830,30 @@
     <section class="section faq-section" id="faq" aria-labelledby="faq-title">
       <div class="wrap">
         <div class="section-heading">
-          <span class="eyebrow">आपकी जानकारी के लिए</span>
-          <h2 id="faq-title">प्रायः पूछे जाने वाले प्रश्न</h2>
-          <p>पंजीकरण और आयोजन में सहभागिता से जुड़ी आवश्यक जानकारी।</p>
+          <span class="eyebrow" data-i18n="faqEyebrow">आपकी जानकारी के लिए</span>
+          <h2 id="faq-title" data-i18n="faqTitle">प्रायः पूछे जाने वाले प्रश्न</h2>
+          <p data-i18n="faqIntro">पंजीकरण और आयोजन में सहभागिता से जुड़ी आवश्यक जानकारी।</p>
         </div>
         <div class="faq-list">
           <details class="faq-item">
-            <summary>क्या पंजीकरण निःशुल्क है?</summary>
-            <p class="faq-answer">हाँ, पंजीकरण निःशुल्क है। फॉर्म में अपनी जानकारी भरें; सबमिट करने पर विवरण WhatsApp के माध्यम से आयोजन टीम को भेजने का विकल्प खुलेगा।</p>
+            <summary data-i18n="faq1Q">क्या पंजीकरण निःशुल्क है?</summary>
+            <p class="faq-answer" data-i18n="faq1A">हाँ, पंजीकरण निःशुल्क है। फॉर्म में अपनी जानकारी भरें; सबमिट करने पर आपका डिजिटल सहभागिता पास बनेगा, जिसे आप डाउनलोड कर WhatsApp पर भेज सकते हैं।</p>
           </details>
           <details class="faq-item">
-            <summary>इस आयोजन में कौन भाग ले सकता है?</summary>
-            <p class="faq-answer">समाज के सभी इच्छुक व्यक्ति और परिवार समरसता महायज्ञ में सहभागी बन सकते हैं। संस्कारों के संबंध में मार्गदर्शन के लिए आयोजन टीम से संपर्क करें।</p>
+            <summary data-i18n="faq2Q">“मैं भी सनातनी !” अभियान क्या है?</summary>
+            <p class="faq-answer" data-i18n="faq2A">यह एक विशेष सामाजिक अभियान है, जिसमें जाति-सूचक उपनाम या शब्दों के स्थान पर स्वेच्छा से “सनातनी” अपनाने का आह्वान किया गया है – ताकि जाति से पहले हमारी पहचान सनातन हो। गर्व से कहो – मैं भी सनातनी हूँ!</p>
           </details>
           <details class="faq-item">
-            <summary>आयोजन कब और कहाँ होगा?</summary>
-            <p class="faq-answer">आयोजन 24 जनवरी 2027 को प्रातः 9:00 बजे, जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ में होगा।</p>
+            <summary data-i18n="faq3Q">इस आयोजन में कौन भाग ले सकता है?</summary>
+            <p class="faq-answer" data-i18n="faq3A">समाज के सभी वर्गों के इच्छुक व्यक्ति और परिवार, बिना किसी जातिगत भेदभाव के, समरसता महायज्ञ में सहभागी बन सकते हैं। यज्ञोपवीत एवं शिखा संस्कार के संबंध में मार्गदर्शन के लिए आयोजन टीम से संपर्क करें।</p>
           </details>
           <details class="faq-item">
-            <summary>परिवार या समूह के साथ पंजीकरण कैसे करें?</summary>
-            <p class="faq-answer">फॉर्म में सहभागी संख्या चुनें और अपना विवरण सबमिट करें। पाँच या अधिक सहभागियों वाले समूह के लिए सहायता चाहिए तो <a href="tel:+917054219977">+91 70542 19977</a> पर कॉल करें।</p>
+            <summary data-i18n="faq4Q">आयोजन कब और कहाँ होगा?</summary>
+            <p class="faq-answer" data-i18n="faq4A">आयोजन 24 जनवरी 2027 को प्रातः 9:00 बजे, जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ, उत्तर प्रदेश में होगा। आयोजक – राष्ट्रीय हिन्दू रक्षा परिषद।</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="faq5Q">परिवार या समूह के साथ पंजीकरण कैसे करें?</summary>
+            <p class="faq-answer" data-i18n="faq5A">प्रत्येक सहभागी अपना अलग पंजीकरण करें, ताकि सबको अपना व्यक्तिगत डिजिटल पास मिल सके। पाँच या अधिक सहभागियों वाले समूह के लिए सहायता चाहिए तो <a href="tel:+917054219977">+91 70542 19977</a> पर कॉल करें।</p>
           </details>
         </div>
       </div>
@@ -767,10 +862,10 @@
     <section class="sankalp-band" aria-labelledby="sankalp-title">
       <div class="wrap sankalp-inner">
         <div>
-          <span class="eyebrow">हमारा संकल्प</span>
-          <h2 id="sankalp-title">भेदभाव मिटाएं, भाईचारा बढ़ाएं — समाज जोड़ो, समाज तोड़ो मत</h2>
+          <span class="eyebrow" data-i18n="bandEyebrow">एक जाति - एक समाज - एक सनातन</span>
+          <h2 id="sankalp-title" data-i18n="bandTitle">गर्व से कहो – मैं भी सनातनी हूँ! संघे शक्ति कलियुगे !</h2>
         </div>
-        <a class="button" href="#register">निःशुल्क पंजीकरण <span aria-hidden="true">→</span></a>
+        <a class="button" href="#register"><span data-i18n="ctaHeader">निःशुल्क पंजीकरण</span> <span aria-hidden="true">→</span></a>
       </div>
     </section>
   </main>
@@ -781,30 +876,32 @@
         <a class="footer-brand" href="#event">
           <img class="footer-logo" src="rhrp-logo.png" alt="राष्ट्रीय हिन्दू रक्षा परिषद">
           <span>
-            <span class="footer-brand-name">राष्ट्रीय हिन्दू रक्षा परिषद (RHRP)</span>
-            <span class="footer-motto">योगक्षेमो नः कल्पताम् • सनातन की रक्षा ही राष्ट्र की रक्षा है</span>
+            <span class="footer-brand-name" data-i18n="footerBrand">राष्ट्रीय हिन्दू रक्षा परिषद (RHRP)</span>
+            <span class="footer-motto" data-i18n="brandMotto">योगक्षेमो नः कल्पताम् • सनातन की रक्षा ही राष्ट्र की रक्षा है</span>
           </span>
         </a>
-        <nav class="footer-links" aria-label="नीतियाँ और आयोजन अनुभाग">
-          <a href="https://www.rhrp.in/privacy-policy">गोपनीयता नीति</a>
-          <a href="https://www.rhrp.in/terms">नियम एवं शर्तें</a>
-          <a href="#pillars">मुख्य स्तम्भ</a>
-          <a href="#highlights">आयोजन विवरण</a>
-          <a href="#faq">सामान्य प्रश्न</a>
-          <a href="#event">आयोजन</a>
+        <nav class="footer-links" aria-label="नीतियाँ और आयोजन अनुभाग" data-i18n-aria="footerNavAria">
+          <a href="https://www.rhrp.in/privacy-policy" data-i18n="linkPrivacy">गोपनीयता नीति</a>
+          <a href="https://www.rhrp.in/terms" data-i18n="linkTerms">नियम एवं शर्तें</a>
+          <a href="#purpose" data-i18n="navPurpose">उद्देश्य</a>
+          <a href="#pillars" data-i18n="navPillars">मुख्य स्तम्भ</a>
+          <a href="#highlights" data-i18n="linkPledges">संकल्प</a>
+          <a href="#participate" data-i18n="navParticipate">सहभागिता</a>
+          <a href="#faq" data-i18n="linkFaq">सामान्य प्रश्न</a>
+          <a href="#event" data-i18n="navEvent">आयोजन</a>
         </nav>
       </div>
       <div class="footer-details">
-        <address class="footer-address">लखनऊ कार्यालय: 1st Floor, 3/180, Vibhav Khand - 3, Near Kathauta Square, Gomti Nagar, Lucknow – 226010.</address>
-        <div class="footer-contact-links" aria-label="RHRP संपर्क">
+        <address class="footer-address" data-i18n="address">लखनऊ कार्यालय: 1st Floor, 3/180, Vibhav Khand - 3, Near Kathauta Square, Gomti Nagar, Lucknow – 226010.</address>
+        <div class="footer-contact-links" aria-label="RHRP संपर्क" data-i18n-aria="contactAria">
           <a href="tel:+917054219977">+91 70542 19977</a>
           <a href="tel:+918354005477">+91 83540 05477</a>
           <a href="mailto:rashtriyahindurakshaparishad@gmail.com">rashtriyahindurakshaparishad@gmail.com</a>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© 2027 राष्ट्रीय हिन्दू रक्षा परिषद। सर्वाधिकार सुरक्षित।</span>
-        <span>सामाजिक समरसता महायज्ञ · लखनऊ</span>
+        <span data-i18n="copyright">© 2027 राष्ट्रीय हिन्दू रक्षा परिषद। सर्वाधिकार सुरक्षित।</span>
+        <span data-i18n="footerTag">सामाजिक समरसता महायज्ञ · लखनऊ</span>
       </div>
     </div>
   </footer>
@@ -813,6 +910,258 @@
     const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwQ_G1vVEwRS7erXxiXLnVEpldycezMZgEA46z2y9w_nXpUTmqpN_XqmHS-BN-Ed1g/exec";
 
     (() => {
+      /* ---------- Language (हिन्दी / English) ---------- */
+      const LANG_KEY = "rhrp_lang";
+      const EN = {
+        pageTitle: "Samajik Samrasta Mahayagya 2027 | RHRP",
+        metaDesc: "One Caste - One Society - One Sanatan. Join the Samajik Samrasta Mahayagya on 24 January 2027 at Janeshwar Mishra Park, Gomti Nagar, Lucknow, organized by Rashtriya Hindu Raksha Parishad. Create your free participation pass – say it with pride: I too am a Sanatani!",
+        brandAria: "Rashtriya Hindu Raksha Parishad",
+        brandName: "Rashtriya Hindu Raksha Parishad",
+        brandMotto: "Yogakshemo Nah Kalpatam",
+        navAria: "Main sections",
+        navEvent: "Event",
+        navPurpose: "Purpose",
+        navPillars: "Key Pillars",
+        navParticipate: "Participate",
+        navContact: "Contact",
+        phoneAria: "Call the helpline +91 70542 19977",
+        ctaHeader: "Register Free",
+        heroBadge: "Jai Sanatan • 24 January 2027 • Lucknow",
+        heroTitle: "Samajik Samrasta <span>Mahayagya 2027</span>",
+        heroDesc: "<strong>One Caste - One Society - One Sanatan</strong><br>Building a society free from caste discrimination: cultured, organised and harmonious. Join this Mahayagya and say it with pride – I too am a Sanatani!",
+        venue: "Janeshwar Mishra Park, Gomti Nagar, Lucknow, Uttar Pradesh",
+        dateTime: "24 January 2027 · 9:00 AM",
+        organizer: "Organized by Rashtriya Hindu Raksha Parishad",
+        ctaRegister: "Register for Free",
+        ctaPillars: "See Key Pillars",
+        countdownAria: "Time left until the Mahayagya begins",
+        countdownTitle: "The Mahayagya begins in",
+        cdDays: "Days",
+        cdHours: "Hours",
+        cdMinutes: "Minutes",
+        cdSeconds: "Seconds",
+        registerAria: "Participation pass registration",
+        passLabel: "Digital Participation Pass",
+        passTitle: "Main Bhi Sanatanee Pass",
+        passNameLabel: "Name",
+        passMetaLabel: "District · Category",
+        formTitle: "Register Your Participation",
+        formSub: "Fill in your details and see your digital pass preview instantly.",
+        lblName: "Full Name *",
+        phName: "Enter your full name",
+        lblPhone: "Mobile / WhatsApp Number *",
+        phPhone: "10-digit mobile number",
+        lblDistrict: "Your District *",
+        phDistrict: "e.g. Lucknow",
+        lblCategory: "Participation Category",
+        catSanskar: "Yagyopavit &amp; Shikha Sanskar",
+        catSeva: "Volunteer Service (Swayam Seva)",
+        lblPhoto: "Upload Your Photo *",
+        ctaSubmit: "Reserve My Place",
+        privacyNote: "This pass preview is created in your browser. To confirm participation, send your details on WhatsApp or contact the helpline.",
+        resultTitle: "Your digital participation pass is ready",
+        resultIdLabel: "Pass No.:",
+        ctaDownload: "Download Pass (PNG)",
+        ctaShare: "Share Pass on WhatsApp",
+        resultHelp: "On a computer: download the pass first, then attach it in your WhatsApp chat.<br>Helpline:",
+        trustAria: "Key highlights of the event",
+        trust1: "Participants targeted",
+        trust2: "Active volunteers",
+        trust3v: "Yagyopavit Sanskar",
+        trust3c: "&amp; Shikha Sanskar",
+        trust4v: "Sanghe Shakti Kaliyuge!",
+        trust4c: "Strength lies in unity",
+        purposeEyebrow: "Why, for what and for whom?",
+        purposeTitle: "Purpose of the Samajik Samrasta Mahayagya",
+        purposeIntro: "Organized by Rashtriya Hindu Raksha Parishad, this Mahayagya is a collective resolve to rise above caste and social divisions and build an organised, cultured and harmonious Sanatan society.",
+        why1Label: "Why?",
+        why1Title: "To rise above discrimination",
+        why1Text: "Caste, notions of high and low, and social divisions have weakened our society. Breaking down these walls and uniting Sanatan society in one thread again is essential.",
+        why2Label: "For what?",
+        why2Title: "Unity, respect and awakening",
+        why2Text: "Building a discrimination-free, educated and cultured society through mutual respect, social unity and cultural awakening.",
+        why3Label: "For whom?",
+        why3Title: "For every Sanatani",
+        why3Text: "For every section of society, every family, our youth and Matrishakti – so that everyone is part of the Sanatan family with equal dignity.",
+        pillarsEyebrow: "One Caste - One Society - One Sanatan",
+        pillarsTitle: "Key Pillars",
+        pillarsIntro: "Sanskar, the guidance of saints and a shared Sanatani identity – the foundations of a harmonious society.",
+        pillar1Title: "Yagyopavit Sanskar &amp; Shikha Sanskar",
+        pillar1Text: "Sacred thread (Yagyopavit) and Shikha ceremonies performed by acharyas with Vedic rites, without any caste discrimination – an equal right for all to Sanatan sanskars.",
+        pillar2Title: "Guidance of Saints and Scholars",
+        pillar2Text: "Blessings and guidance from revered saints, mahatmas and scholars, spreading the message of harmony, sanskar and Sanatan values.",
+        pillar3Title: "“Main Bhi Sanatanee!” Special Social Campaign",
+        pillar3Text: "A call to voluntarily adopt “Sanatani” in place of caste-indicative surnames or words. Say it with pride – I too am a Sanatani!",
+        pledgesEyebrow: "Pledges of Social Harmony",
+        pledgesTitle: "Six Pledges for a Harmonious Society",
+        pledgesIntro: "Every participant in the Mahayagya will take a vow to unite society through these pledges.",
+        pledge1Label: "Pledge 1",
+        pledge1Title: "A discrimination-free society",
+        pledge1Text: "A society free from caste, hierarchy and untouchability, founded on equality and brotherhood.",
+        pledge2Label: "Pledge 2",
+        pledge2Title: "An educated and cultured society",
+        pledge2Text: "Raising an aware generation of good character through education and Sanatan sanskars.",
+        pledge3Label: "Pledge 3",
+        pledge3Title: "Social cooperation",
+        pledge3Text: "Standing by one another in joy and sorrow, with a spirit of service and mutual support.",
+        pledge4Label: "Pledge 4",
+        pledge4Title: "Youth power",
+        pledge4Text: "Inspiring young people to lead in harmony, service and nation-building.",
+        pledge5Label: "Pledge 5",
+        pledge5Title: "Respect for Matrishakti",
+        pledge5Text: "The highest place for the dignity, safety and participation of women in family and society.",
+        pledge6Label: "Pledge 6",
+        pledge6Title: "Sanatani identity",
+        pledge6Text: "Sanatan before caste – proudly embracing the identity of “One Caste - One Society - One Sanatan”.",
+        partEyebrow: "Sanghe Shakti Kaliyuge! – Strength lies in unity",
+        partTitle: "How can you take part?",
+        partIntro: "Our goal is the participation of more than 20,000 people – your presence and support will make this Mahayagya a success.",
+        part1Title: "Register and attend",
+        part1Text: "Register for free, create your digital participation pass and join us with your family at Janeshwar Mishra Park, Lucknow on 24 January 2027.",
+        part2Title: "Sanskar or volunteer service",
+        part2Text: "Take part in the Yagyopavit &amp; Shikha Sanskar, or support the event arrangements as a volunteer.",
+        part3Title: "Bring your community along",
+        part3Text: "Connect your family, friends and community with the “Main Bhi Sanatanee!” campaign and share this message on WhatsApp.",
+        faqEyebrow: "For your information",
+        faqTitle: "Frequently Asked Questions",
+        faqIntro: "Everything you need to know about registration and taking part.",
+        faq1Q: "Is registration free?",
+        faq1A: "Yes, registration is free. Fill in the form and submit it to get your digital participation pass, which you can download and share on WhatsApp.",
+        faq2Q: "What is the “Main Bhi Sanatanee!” campaign?",
+        faq2A: "It is a special social campaign that invites people to voluntarily adopt “Sanatani” in place of caste-indicative surnames or words – so that our identity is Sanatan before caste. Say it with pride – I too am a Sanatani!",
+        faq3Q: "Who can take part in this event?",
+        faq3A: "All interested people and families from every section of society can take part in the Mahayagya, without any caste discrimination. Contact the organising team for guidance on the Yagyopavit &amp; Shikha Sanskar.",
+        faq4Q: "When and where will the event take place?",
+        faq4A: "On 24 January 2027 at 9:00 AM, at Janeshwar Mishra Park, Gomti Nagar, Lucknow, Uttar Pradesh. Organized by Rashtriya Hindu Raksha Parishad.",
+        faq5Q: "How do families or groups register?",
+        faq5A: "Each participant should register separately so that everyone receives a personal digital pass. For help with groups of five or more, call <a href=\"tel:+917054219977\">+91 70542 19977</a>.",
+        bandEyebrow: "One Caste - One Society - One Sanatan",
+        bandTitle: "Say it with pride – I too am a Sanatani! Sanghe Shakti Kaliyuge!",
+        footerBrand: "Rashtriya Hindu Raksha Parishad (RHRP)",
+        footerNavAria: "Policies and event sections",
+        linkPrivacy: "Privacy Policy",
+        linkTerms: "Terms &amp; Conditions",
+        linkPledges: "Pledges",
+        linkFaq: "FAQ",
+        address: "Lucknow Office: 1st Floor, 3/180, Vibhav Khand - 3, Near Kathauta Square, Gomti Nagar, Lucknow – 226010.",
+        contactAria: "RHRP contact",
+        copyright: "© 2027 Rashtriya Hindu Raksha Parishad. All rights reserved.",
+        footerTag: "Samajik Samrasta Mahayagya · Lucknow"
+      };
+      const STR = {
+        hi: {
+          countdownStarted: "महायज्ञ का शुभारंभ हो चुका है",
+          defaultName: "आपका शुभ नाम",
+          defaultDistrict: "लखनऊ",
+          passNo: "पास संख्या:",
+          photoType: "कृपया केवल फोटो (image) फ़ाइल चुनें।",
+          photoBroken: "यह फोटो खुल नहीं पाई, कृपया JPG या PNG फोटो चुनें।",
+          photoMissing: "कृपया अपनी फोटो अपलोड करें।",
+          submitting: "पंजीकरण हो रहा है...",
+          statusRegistering: "आपका पंजीकरण दर्ज हो रहा है…",
+          statusCreating: "आपका पास कार्ड बन रहा है…",
+          statusFailed: "पास कार्ड नहीं बन सका। कृपया पुनः प्रयास करें या +91 70542 19977 पर कॉल करें।",
+          statusReady: (id) => `आपका पास कार्ड (पास संख्या ${id}) तैयार है। नीचे से डाउनलोड करें या WhatsApp पर भेजें।`,
+          statusOffline: (id) => `आपका पास कार्ड (पास संख्या ${id}) तैयार है, पर नेटवर्क समस्या के कारण पंजीकरण सर्वर तक नहीं पहुँचा। कृपया पास WhatsApp पर भेजें या +91 70542 19977 पर कॉल करें।`,
+          shareTitle: "RHRP डिजिटल सहभागिता पास",
+          share: (d) => [
+            "॥ जय सनातन ॥",
+            "मेरा डिजिटल सहभागिता पास — सामाजिक समरसता महायज्ञ 2027",
+            "एक जाति - एक समाज - एक सनातन",
+            `पास संख्या: ${d.passId}`,
+            `नाम: ${d.name}`,
+            `जिला: ${d.district}`,
+            `सम्पर्क: ${d.phone}`,
+            `श्रेणी: ${d.category}`,
+            "स्थान: जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ",
+            "दिनांक: 24 जनवरी 2027 (प्रातः 9:00 बजे)",
+            "गर्व से कहो – मैं भी सनातनी हूँ!",
+            "हेल्पलाइन: +91 70542 19977, +91 83540 05477"
+          ],
+          card: {
+            org: "राष्ट्रीय हिन्दू रक्षा परिषद", orgSize: 46,
+            sub: "Rashtriya Hindu Raksha Parishad",
+            event: "सामाजिक समरसता महायज्ञ 2027",
+            idLabel: "पास संख्या: ", badge: "सहभागिता पास",
+            name: "नाम", district: "जिला", phone: "सम्पर्क", category: "श्रेणी",
+            venueLabel: "स्थान: ", venue: "जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ",
+            dateLabel: "दिनांक: ", date: "24 जनवरी 2027 (प्रातः 9:00 बजे)",
+            helpline: "हेल्पलाइन: +91 70542 19977  ·  +91 83540 05477"
+          }
+        },
+        en: {
+          countdownStarted: "The Mahayagya has begun",
+          defaultName: "Your name",
+          defaultDistrict: "Lucknow",
+          passNo: "Pass No.:",
+          photoType: "Please choose an image file only.",
+          photoBroken: "This photo could not be opened. Please choose a JPG or PNG photo.",
+          photoMissing: "Please upload your photo.",
+          submitting: "Registering...",
+          statusRegistering: "Registering you…",
+          statusCreating: "Creating your pass card…",
+          statusFailed: "The pass card could not be created. Please try again or call +91 70542 19977.",
+          statusReady: (id) => `Your pass card (Pass No. ${id}) is ready. Download it below or share it on WhatsApp.`,
+          statusOffline: (id) => `Your pass card (Pass No. ${id}) is ready, but a network problem stopped the registration from reaching our server. Please send the pass on WhatsApp or call +91 70542 19977.`,
+          shareTitle: "RHRP Digital Participation Pass",
+          share: (d) => [
+            "Jai Sanatan!",
+            "My Digital Participation Pass — Samajik Samrasta Mahayagya 2027",
+            "One Caste - One Society - One Sanatan",
+            `Pass No.: ${d.passId}`,
+            `Name: ${d.name}`,
+            `District: ${d.district}`,
+            `Contact: ${d.phone}`,
+            `Category: ${categoryLabel(d.category)}`,
+            "Venue: Janeshwar Mishra Park, Gomti Nagar, Lucknow",
+            "Date: 24 January 2027 (9:00 AM)",
+            "Say it with pride – I too am a Sanatani!",
+            "Helpline: +91 70542 19977, +91 83540 05477"
+          ],
+          card: {
+            org: "Rashtriya Hindu Raksha Parishad", orgSize: 40,
+            sub: "राष्ट्रीय हिन्दू रक्षा परिषद",
+            event: "Samajik Samrasta Mahayagya 2027",
+            idLabel: "Pass No.: ", badge: "Participation Pass",
+            name: "Name", district: "District", phone: "Contact", category: "Category",
+            venueLabel: "Venue: ", venue: "Janeshwar Mishra Park, Gomti Nagar, Lucknow",
+            dateLabel: "Date: ", date: "24 January 2027 (9:00 AM)",
+            helpline: "Helpline: +91 70542 19977  ·  +91 83540 05477"
+          }
+        }
+      };
+      const CATEGORY_EN = { "यज्ञोपवीत एवं शिखा संस्कार": "Yagyopavit & Shikha Sanskar", "स्वयं सेवा": "Volunteer Service (Swayam Seva)" };
+      let currentLang = "hi";
+      try { if (localStorage.getItem(LANG_KEY) === "en") currentLang = "en"; } catch {}
+      const t = (key) => STR[currentLang][key];
+      const categoryLabel = (value) => (currentLang === "en" && CATEGORY_EN[value]) || value;
+
+      // The Hindi markup is the source; capture it once so switching back restores it exactly.
+      const HI = {};
+      const i18nNodes = [...document.querySelectorAll("[data-i18n]")];
+      const phNodes = [...document.querySelectorAll("[data-i18n-ph]")];
+      const ariaNodes = [...document.querySelectorAll("[data-i18n-aria]")];
+      i18nNodes.forEach((el) => { HI[el.dataset.i18n] = el.innerHTML; });
+      phNodes.forEach((el) => { HI[el.dataset.i18nPh] = el.getAttribute("placeholder"); });
+      ariaNodes.forEach((el) => { HI[el.dataset.i18nAria] = el.getAttribute("aria-label"); });
+      HI.pageTitle = document.title;
+      const metaDesc = document.querySelector('meta[name="description"]');
+      HI.metaDesc = metaDesc ? metaDesc.content : "";
+
+      function applyStaticText(lang) {
+        const dict = lang === "en" ? EN : HI;
+        const pick = (key) => (dict[key] !== undefined ? dict[key] : HI[key]);
+        i18nNodes.forEach((el) => { el.innerHTML = pick(el.dataset.i18n); });
+        phNodes.forEach((el) => el.setAttribute("placeholder", pick(el.dataset.i18nPh)));
+        ariaNodes.forEach((el) => el.setAttribute("aria-label", pick(el.dataset.i18nAria)));
+        document.title = pick("pageTitle");
+        if (metaDesc) metaDesc.content = pick("metaDesc");
+        document.documentElement.lang = lang;
+        document.querySelectorAll(".lang-switch [data-lang]").forEach((button) => {
+          button.setAttribute("aria-pressed", String(button.dataset.lang === lang));
+        });
+      }
+
       const eventTime = new Date("2027-01-24T09:00:00+05:30").getTime();
       const countdownTitle = document.getElementById("countdown-title");
       const countdown = {
@@ -825,7 +1174,7 @@
       function updateCountdown() {
         const remaining = eventTime - Date.now();
         if (remaining <= 0) {
-          countdownTitle.textContent = "महायज्ञ का शुभारंभ हो चुका है";
+          countdownTitle.textContent = t("countdownStarted");
           Object.values(countdown).forEach((part) => { part.textContent = "00"; });
           return;
         }
@@ -843,20 +1192,20 @@
       const nameInput = document.getElementById("full-name");
       const phoneInput = document.getElementById("phone");
       const districtInput = document.getElementById("district");
-      const participantInput = document.getElementById("participants");
       const categoryInput = document.getElementById("category");
       const passName = document.getElementById("preview-name");
       const passMeta = document.getElementById("preview-meta");
       const formStatus = document.getElementById("form-status");
 
       function updatePassPreview() {
-        passName.textContent = nameInput.value.trim() || "आपका शुभ नाम";
-        const district = districtInput.value.trim() || "लखनऊ";
-        passMeta.textContent = `${district} · ${participantInput.value} · ${categoryInput.value}`;
+        passName.textContent = nameInput.value.trim() || t("defaultName");
+        const district = districtInput.value.trim() || t("defaultDistrict");
+        passMeta.textContent = `${district} · ${categoryLabel(categoryInput.value)}`;
+        previewPassId.textContent = `${t("passNo")} ${previewPassNumber}`;
       }
 
       [nameInput, districtInput].forEach((input) => input.addEventListener("input", updatePassPreview));
-      [participantInput, categoryInput].forEach((input) => input.addEventListener("change", updatePassPreview));
+      categoryInput.addEventListener("change", updatePassPreview);
 
       function trackLeadIntent() {
         if (typeof window.gtag === "function") {
@@ -905,7 +1254,7 @@
         photoUrl = "";
         if (!file) { setPhotoPreviews(""); return; }
         if (file.type && !file.type.startsWith("image/")) {
-          rejectPhoto("कृपया केवल फोटो (image) फ़ाइल चुनें।");
+          rejectPhoto(t("photoType"));
           return;
         }
         const url = URL.createObjectURL(file);
@@ -916,7 +1265,7 @@
           photoImage = img;
           setPhotoPreviews(url);
         } catch {
-          rejectPhoto("यह फोटो खुल नहीं पाई, कृपया JPG या PNG फोटो चुनें।");
+          rejectPhoto(t("photoBroken"));
         }
       });
 
@@ -935,7 +1284,7 @@
 
       function loadCardFonts() {
         if (!document.fonts || !document.fonts.load) return Promise.resolve();
-        const sample = "राष्ट्रीय हिन्दू RHRP-2027 +91 0123456789";
+        const sample = "राष्ट्रीय हिन्दू Rashtriya RHRP-2027 +91 0123456789";
         const fonts = [serifFont(800, 46), serifFont(700, 28), sansFont(800, 32), sansFont(700, 24), sansFont(600, 20)];
         return Promise.all(fonts.map((font) => document.fonts.load(font, sample).catch(() => null)));
       }
@@ -1015,6 +1364,7 @@
       }
 
       function drawPassCard(canvas, data, logo) {
+        const L = STR[currentLang].card;
         const ctx = canvas.getContext("2d");
         ctx.setTransform(CARD_SCALE, 0, 0, CARD_SCALE, 0, 0);
         ctx.clearRect(0, 0, CARD_W, CARD_H);
@@ -1064,14 +1414,14 @@
         }
 
         ctx.fillStyle = "#ffffff";
-        ctx.font = serifFont(800, 46);
-        ctx.fillText("राष्ट्रीय हिन्दू रक्षा परिषद", 206, 74);
+        ctx.font = serifFont(800, L.orgSize);
+        ctx.fillText(L.org, 206, 74);
         ctx.fillStyle = "rgba(255, 255, 255, .86)";
         ctx.font = sansFont(600, 20);
-        ctx.fillText("Rashtriya Hindu Raksha Parishad", 208, 108);
+        ctx.fillText(L.sub, 208, 108);
         ctx.fillStyle = "#fff3c4";
         ctx.font = serifFont(700, 28);
-        ctx.fillText("सामाजिक समरसता महायज्ञ 2027", 206, 152);
+        ctx.fillText(L.event, 206, 152);
 
         // Sub-header strip
         ctx.fillStyle = "#fff1dc";
@@ -1080,7 +1430,7 @@
         ctx.fillRect(0, 252, CARD_W, 2);
         ctx.font = sansFont(700, 24);
         ctx.fillStyle = "#9a3412";
-        const idLabel = "पास संख्या: ";
+        const idLabel = L.idLabel;
         ctx.fillText(idLabel, 50, 228);
         const idLabelWidth = ctx.measureText(idLabel).width;
         ctx.font = sansFont(800, 26);
@@ -1088,7 +1438,7 @@
         ctx.fillText(data.passId, 50 + idLabelWidth, 228);
 
         ctx.font = sansFont(800, 23);
-        const badgeText = "सहभागिता पास";
+        const badgeText = L.badge;
         const badgeW = ctx.measureText(badgeText).width + 60;
         const badgeX = CARD_W - 50 - badgeW;
         const badge = ctx.createLinearGradient(badgeX, 0, badgeX + badgeW, 0);
@@ -1126,10 +1476,10 @@
         const detailX = 380;
         const detailW = CARD_W - 50 - detailX;
         const rows = [
-          { label: "नाम", value: data.name, lines: 1, size: 36 },
-          { label: "पता", value: data.district, lines: 2, size: 32 },
-          { label: "सम्पर्क", value: data.phone, lines: 1, size: 32 },
-          { label: "श्रेणी", value: data.category, lines: 1, size: 32 }
+          { label: L.name, value: data.name, lines: 1, size: 36 },
+          { label: L.district, value: data.district, lines: 2, size: 32 },
+          { label: L.phone, value: data.phone, lines: 1, size: 32 },
+          { label: L.category, value: categoryLabel(data.category), lines: 1, size: 32 }
         ];
         let y = 292;
         rows.forEach((row, index) => {
@@ -1158,16 +1508,16 @@
         ctx.fillStyle = "#fcd34d";
         ctx.fillRect(0, 700, CARD_W, 4);
         drawCenteredSegments(ctx, [
-          ["स्थान: ", "#fcd34d", 800],
-          ["जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ", "#ffffff", 700],
+          [L.venueLabel, "#fcd34d", 800],
+          [L.venue, "#ffffff", 700],
           ["   |   ", "rgba(255, 255, 255, .55)", 700],
-          ["दिनांक: ", "#fcd34d", 800],
-          ["24 जनवरी 2027 (प्रातः 9:00 बजे)", "#ffffff", 700]
+          [L.dateLabel, "#fcd34d", 800],
+          [L.date, "#ffffff", 700]
         ], CARD_W / 2, 756, CARD_W - 160, 24);
         ctx.font = sansFont(600, 19);
         ctx.fillStyle = "rgba(255, 255, 255, .82)";
         ctx.textAlign = "center";
-        ctx.fillText("हेल्पलाइन: +91 70542 19977  ·  +91 83540 05477", CARD_W / 2, 796);
+        ctx.fillText(L.helpline, CARD_W / 2, 796);
         ctx.textAlign = "left";
 
         // Outer gold border
@@ -1213,39 +1563,29 @@
       const shareButton = document.getElementById("share-pass");
       const submitButton = form.querySelector(".submit-button");
       const previewPassId = document.getElementById("preview-pass-id");
+      let previewPassNumber = "RHRP-2027-00001";
+      let lastPassData = null;
       let passBlobUrl = "";
       let passFile = null;
       let passShareText = "";
 
-      function showPassResult(blob, data) {
+      function showPassResult(blob, data, scroll = true) {
         if (passBlobUrl) URL.revokeObjectURL(passBlobUrl);
         passBlobUrl = URL.createObjectURL(blob);
         const serial = data.passId.split("-").pop();
         const fileName = `RHRP-Sahbhagita-Pass-${serial}.png`;
         passFile = new File([blob], fileName, { type: "image/png" });
-        passShareText = [
-          "॥ जय सनातन ॥",
-          "मेरा डिजिटल सहभागिता पास — सामाजिक समरसता महायज्ञ 2027",
-          `पास संख्या: ${data.passId}`,
-          `नाम: ${data.name}`,
-          `पता: ${data.district}`,
-          `सम्पर्क: ${data.phone}`,
-          `श्रेणी: ${data.category}`,
-          "स्थान: जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ",
-          "दिनांक: 24 जनवरी 2027 (प्रातः 9:00 बजे)",
-          "हेल्पलाइन: +91 70542 19977, +91 83540 05477"
-        ].join("\n");
+        passShareText = t("share")(data).join("\n");
 
         resultImage.src = passBlobUrl;
         resultPassId.textContent = data.passId;
         downloadLink.href = passBlobUrl;
         downloadLink.download = fileName;
-        previewPassId.textContent = `पास संख्या: ${data.passId}`;
+        previewPassNumber = data.passId;
+        previewPassId.textContent = `${t("passNo")} ${data.passId}`;
         passResult.hidden = false;
-        formStatus.textContent = data.offline
-          ? `आपका पास कार्ड (पास संख्या ${data.passId}) तैयार है, पर नेटवर्क समस्या के कारण पंजीकरण सर्वर तक नहीं पहुँचा। कृपया पास WhatsApp पर भेजें या +91 70542 19977 पर कॉल करें।`
-          : `आपका पास कार्ड (पास संख्या ${data.passId}) तैयार है। नीचे से डाउनलोड करें या WhatsApp पर भेजें।`;
-        passResult.scrollIntoView({ block: "start" });
+        formStatus.textContent = data.offline ? t("statusOffline")(data.passId) : t("statusReady")(data.passId);
+        if (scroll) passResult.scrollIntoView({ block: "start" });
       }
 
       function isMobileDevice() {
@@ -1257,7 +1597,7 @@
         if (!passFile) return;
         if (isMobileDevice() && navigator.share && navigator.canShare && navigator.canShare({ files: [passFile] })) {
           try {
-            await navigator.share({ files: [passFile], title: "RHRP डिजिटल सहभागिता पास", text: passShareText });
+            await navigator.share({ files: [passFile], title: t("shareTitle"), text: passShareText });
             return;
           } catch (error) {
             if (error && error.name === "AbortError") return;
@@ -1270,15 +1610,15 @@
         event.preventDefault();
         if (!form.reportValidity()) return;
         if (!photoImage) {
-          rejectPhoto("कृपया अपनी फोटो अपलोड करें।");
+          rejectPhoto(t("photoMissing"));
           return;
         }
 
-        const submitLabel = submitButton.innerHTML;
+        const submitText = submitButton.querySelector("[data-i18n]");
         submitButton.disabled = true;
         submitButton.setAttribute("aria-busy", "true");
-        submitButton.textContent = "पंजीकरण हो रहा है...";
-        formStatus.textContent = "आपका पंजीकरण दर्ज हो रहा है…";
+        submitText.textContent = t("submitting");
+        formStatus.textContent = t("statusRegistering");
         const data = {
           passId: "",
           offline: false,
@@ -1286,7 +1626,7 @@
           district: districtInput.value.trim(),
           phone: phoneInput.value.trim(),
           category: categoryInput.value,
-          participants: participantInput.value,
+          participants: "1",
           photo: photoImage
         };
 
@@ -1300,15 +1640,16 @@
             data.passId = nextLocalPassId();
             data.offline = true;
           }
-          formStatus.textContent = "आपका पास कार्ड बन रहा है…";
+          formStatus.textContent = t("statusCreating");
           await assetsReady;
           const blob = await createPassImage(data);
+          lastPassData = data;
           showPassResult(blob, data);
           trackLeadIntent();
         } catch {
-          formStatus.textContent = "पास कार्ड नहीं बन सका। कृपया पुनः प्रयास करें या +91 70542 19977 पर कॉल करें।";
+          formStatus.textContent = t("statusFailed");
         } finally {
-          submitButton.innerHTML = submitLabel;
+          submitText.innerHTML = (currentLang === "en" ? EN : HI)[submitText.dataset.i18n];
           submitButton.removeAttribute("aria-busy");
           submitButton.disabled = false;
         }
@@ -1378,7 +1719,28 @@
         }
       }
 
-      updatePassPreview();
+      async function setLanguage(lang, persist = true) {
+        currentLang = lang === "en" ? "en" : "hi";
+        if (persist) { try { localStorage.setItem(LANG_KEY, currentLang); } catch {} }
+        applyStaticText(currentLang);
+        updatePassPreview();
+        updateCountdown();
+        photoInput.setCustomValidity("");
+        if (submitButton.disabled) return;
+        if (!lastPassData) { formStatus.textContent = ""; return; }
+        // Redraw the already generated pass card in the chosen language (same Pass ID, no new registration).
+        try {
+          await loadCardFonts();
+          const blob = await createPassImage(lastPassData);
+          showPassResult(blob, lastPassData, false);
+        } catch {}
+      }
+
+      document.querySelectorAll(".lang-switch [data-lang]").forEach((button) => {
+        button.addEventListener("click", () => setLanguage(button.dataset.lang));
+      });
+
+      setLanguage(currentLang, false);
     })();
   </script>
 </body>
