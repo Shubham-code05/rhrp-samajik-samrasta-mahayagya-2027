@@ -1,0 +1,1385 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#C2410C">
+  <meta name="description" content="24 जनवरी 2027 को जनेश्वर मिश्र पार्क, लखनऊ में सामाजिक समरसता महायज्ञ का हिस्सा बनें। निःशुल्क सहभागिता पास बनाएं और भेदभाव-मुक्त समाज का संकल्प लें।">
+  <title>सामाजिक समरसता महायज्ञ 2027 | RHRP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #111827;
+      --slate: #374151;
+      --muted: #4b5563;
+      --orange: #ea580c;
+      --orange-dark: #c2410c;
+      --gold: #d97706;
+      --ivory: #fffdf9;
+      --warm: #fff7ed;
+      --line: #e5e7eb;
+      --gold-line: #fde68a;
+      --serif: "Noto Serif Devanagari", Georgia, serif;
+      --sans: "Noto Sans Devanagari", sans-serif;
+      --width: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      padding-bottom: 0;
+      background: var(--ivory);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    button, input, select { font: inherit; }
+    .wrap { width: min(var(--width), calc(100% - 48px)); margin-inline: auto; }
+    .serif { font-family: var(--serif); }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--orange-dark);
+      font-size: .73rem;
+      font-weight: 700;
+      letter-spacing: .025em;
+    }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 20px;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      background: var(--orange);
+      color: #fff;
+      font-size: .84rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 5px 14px rgba(234, 88, 12, .16);
+      transition: background .2s ease, box-shadow .2s ease, transform .2s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--orange-dark); box-shadow: 0 8px 18px rgba(194, 65, 12, .2); }
+    .button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+      outline: 3px solid rgba(217, 119, 6, .45);
+      outline-offset: 3px;
+    }
+    .button-secondary {
+      border-color: var(--line);
+      background: #fff;
+      color: var(--slate);
+      box-shadow: 0 3px 10px rgba(17, 24, 39, .04);
+    }
+    .button-secondary:hover { border-color: #fdba74; background: #fff7ed; color: var(--orange-dark); }
+    .icon {
+      width: 18px;
+      height: 18px;
+      flex: 0 0 auto;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.8;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(255, 255, 255, .96);
+      backdrop-filter: blur(14px);
+    }
+    .header-inner { display: flex; min-height: 78px; align-items: center; justify-content: space-between; gap: 22px; }
+    .brand { display: inline-flex; min-width: 0; align-items: center; gap: 11px; text-decoration: none; }
+    .brand-logo { width: 46px; height: 46px; flex: 0 0 auto; object-fit: contain; }
+    .brand-name { display: block; color: var(--ink); font-size: .86rem; font-weight: 800; white-space: nowrap; }
+    .brand-motto { display: block; margin-top: 3px; color: #9a4c10; font-size: .59rem; line-height: 1.6; }
+    .header-nav { display: flex; align-items: center; gap: clamp(13px, 2vw, 25px); }
+    .header-nav a:not(.button) { color: var(--slate); font-size: .72rem; font-weight: 600; text-decoration: none; transition: color .18s ease; }
+    .header-nav a:not(.button):hover { color: var(--orange); }
+    .header-actions { display: flex; flex: 0 0 auto; align-items: center; gap: 16px; }
+    .header-phone { display: inline-flex; align-items: center; gap: 7px; color: var(--slate); font-size: .75rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .header-phone .icon { color: var(--orange); }
+    .header-actions .button { min-height: 42px; padding-inline: 15px; font-size: .75rem; }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 58px 0 66px;
+      background-color: #9a3412;
+      background-image:
+        linear-gradient(112deg, rgba(255, 253, 249, .90) 0%, rgba(255, 247, 237, .86) 100%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' fill='none' stroke='%23D97706' stroke-width='1.2' stroke-opacity='.28'%3E%3Cg transform='translate(400 400)'%3E%3Ccircle r='282'/%3E%3Ccircle r='250'/%3E%3Ccircle r='174'/%3E%3Ccircle r='105'/%3E%3Ccircle r='43'/%3E%3Cg%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(0)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(30)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(60)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(90)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(120)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(150)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(180)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(210)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(240)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(270)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(300)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(330)'/%3E%3C/g%3E%3Cpath d='M-206 206H206M-180 171L0 63L180 171M-154 171V245M-116 171V245M-78 171V245M78 171V245M116 171V245M154 171V245M-78 171V132C-78 89-43 62 0 62C43 62 78 89 78 132V171M-30 245V150C-30 116-17 98 0 98C17 98 30 116 30 150V245M-177 245H177'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(ellipse at 19% 44%, rgba(245, 158, 11, .3) 0%, rgba(245, 158, 11, .12) 25%, transparent 58%);
+      background-position: center, left 2% center, center;
+      background-repeat: no-repeat;
+      background-size: cover, min(76vw, 840px) auto, cover;
+      background-image: linear-gradient(112deg, #e06414 0%, #c94d13 53%, #9a3412 100%);
+    }
+    .hero::before {
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800' fill='none' stroke='%23FFE7A0' stroke-width='2'%3E%3Cg transform='translate(400 400)'%3E%3Ccircle r='282'/%3E%3Ccircle r='250'/%3E%3Ccircle r='174'/%3E%3Ccircle r='105'/%3E%3Ccircle r='43'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(30)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(60)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(90)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(120)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(150)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(180)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(210)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(240)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(270)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(300)'/%3E%3Cpath d='M0-105C-31-146-27-198 0-236C27-198 31-146 0-105Z' transform='rotate(330)'/%3E%3C/g%3E%3C/svg%3E") no-repeat right -112px top -206px / min(78vw, 840px) auto;
+      content: "";
+      opacity: .2;
+      pointer-events: none;
+    }
+    .hero::after {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(74, 27, 13, .22), rgba(74, 27, 13, .12) 48%, transparent 72%);
+      content: "";
+      pointer-events: none;
+    }
+    .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(370px, .95fr); align-items: center; gap: clamp(38px, 6vw, 76px); }
+    .hero-copy { max-width: 610px; }
+    .hero h1 { color: #fffaf0; }
+    .hero h1 span { color: #ffd166; }
+    .hero-description { color: #fff3df; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 13px;
+      border: 1px solid rgba(255, 220, 145, .5);
+      border-radius: 999px;
+      background: rgba(91, 28, 12, .25);
+      color: #fff0cd;
+      font-size: .7rem;
+      font-weight: 700;
+    }
+    .badge-dot { width: 7px; height: 7px; border-radius: 50%; background: #ffd166; box-shadow: 0 0 0 4px rgba(255, 209, 102, .16); }
+    h1 {
+      margin: 21px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(2.35rem, 4.5vw, 4.25rem);
+      font-weight: 700;
+      letter-spacing: -.055em;
+      line-height: 1.32;
+    }
+    h1 span { display: block; color: var(--orange); }
+    .hero-description { max-width: 555px; margin: 17px 0 21px; color: #fff3df; font-size: .91rem; line-height: 2; }
+    .venue-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 13px;
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      background: #fff;
+      color: var(--slate);
+      font-size: .75rem;
+      font-weight: 600;
+    }
+    .venue-chip .icon { color: var(--orange); }
+    .event-meta { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 17px; }
+    .meta-item { display: inline-flex; align-items: center; gap: 9px; color: #fff4e3; font-size: .76rem; font-weight: 700; }
+    .meta-icon { display: grid; width: 34px; height: 34px; place-items: center; border: 1px solid rgba(255, 220, 145, .5); border-radius: 9px; background: rgba(91, 28, 12, .22); color: #ffd166; }
+    .meta-icon .icon { width: 16px; height: 16px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-top: 22px; }
+    .hero-actions .button { min-height: 45px; font-size: .78rem; }
+    .hero-actions .button:first-child { background: #ffd166; color: #4a1b0d; box-shadow: 0 7px 18px rgba(70, 24, 8, .2); }
+    .hero-actions .button:first-child:hover { background: #ffe08a; }
+    .hero-actions .button-secondary { border-color: rgba(255, 255, 255, .46); background: rgba(255, 255, 255, .1); color: #fffaf0; box-shadow: none; backdrop-filter: blur(8px); }
+    .hero-actions .button-secondary:hover { border-color: rgba(255, 255, 255, .72); background: rgba(255, 255, 255, .18); color: #fff; }
+    .countdown {
+      max-width: 540px;
+      margin-top: 25px;
+      padding: 16px 18px 17px;
+      border: 1px solid rgba(255, 220, 145, .32);
+      border-radius: 14px;
+      background: rgba(91, 28, 12, .3);
+      box-shadow: 0 8px 26px rgba(70, 24, 8, .12);
+      backdrop-filter: blur(8px);
+    }
+    .countdown-title { margin: 0 0 11px; color: #fff0d4; font-size: .7rem; font-weight: 700; }
+    .countdown-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+    .countdown-unit { padding-inline: 12px; border-right: 1px solid rgba(255, 240, 212, .24); text-align: center; }
+    .countdown-unit:first-child { padding-left: 0; }
+    .countdown-unit:last-child { padding-right: 0; border-right: 0; }
+    .countdown-number { display: block; color: #ffd166; font-family: var(--serif); font-size: 1.65rem; font-variant-numeric: tabular-nums; line-height: 1.35; }
+    .countdown-label { color: #fff0d4; font-size: .62rem; }
+
+    .register-card {
+      padding: 20px;
+      border: 1px solid #e8e9ed;
+      border-radius: 18px;
+      background: #fff;
+      box-shadow: 0 18px 50px rgba(17, 24, 39, .09);
+    }
+    .pass-preview {
+      position: relative;
+      overflow: hidden;
+      padding: 15px;
+      border: 1px solid #f4d6ad;
+      border-radius: 13px;
+      background:
+        radial-gradient(ellipse at 94% 0%, rgba(217, 119, 6, .09), transparent 36%),
+        linear-gradient(135deg, #fffdf9, #fff7ed);
+    }
+    .pass-preview::after { position: absolute; right: -40px; bottom: -96px; width: 170px; height: 170px; border: 1px solid rgba(217, 119, 6, .13); border-radius: 50%; content: ""; pointer-events: none; }
+    .pass-top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 46px; padding-top: 6px; padding-bottom: 11px; border-bottom: 1px solid #f3dfc5; }
+    .pass-brand { display: flex; min-width: 0; align-items: center; gap: 9px; }
+    .pass-logo { width: 34px; height: 34px; flex: 0 0 auto; object-fit: contain; }
+    .pass-label { margin: 0; color: #9a3412; font-size: .61rem; font-weight: 700; }
+    .pass-title { margin: 2px 0 0; color: var(--ink); font-family: var(--serif); font-size: .9rem; font-weight: 700; }
+    .pass-year { flex: 0 0 auto; padding: 5px 9px; line-height: 1.4; border-radius: 999px; background: var(--orange); color: #fff; font-size: .62rem; font-weight: 700; }
+    .pass-details { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 10px; padding-top: 11px; }
+    .pass-name-label { display: block; color: #6b7280; font-size: .61rem; }
+    .pass-name { display: block; max-width: 230px; overflow: hidden; color: var(--ink); font-size: .81rem; font-weight: 800; text-overflow: ellipsis; white-space: nowrap; }
+    .pass-meta { display: block; margin-top: 3px; color: #9a3412; font-size: .64rem; font-weight: 700; text-align: right; }
+    .form-heading { margin: 16px 0 12px; }
+    .form-heading h2 { margin: 0; font-size: .97rem; font-weight: 800; }
+    .form-heading p { margin: 4px 0 0; color: #6b7280; font-size: .67rem; line-height: 1.7; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 11px; }
+    .field { min-width: 0; }
+    .field-wide { grid-column: 1 / -1; }
+    .field label { display: block; margin-bottom: 5px; color: var(--slate); font-size: .65rem; font-weight: 700; }
+    .field input, .field select {
+      width: 100%;
+      min-height: 40px;
+      padding: 8px 10px;
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+      font-size: .72rem;
+    }
+    .field input::placeholder { color: #9ca3af; }
+    .field input:focus, .field select:focus { border-color: #fb923c; outline: 3px solid rgba(234, 88, 12, .12); }
+    .submit-button { width: 100%; margin-top: 13px; cursor: pointer; }
+    .privacy-note { margin: 8px 0 0; color: #6b7280; font-size: .59rem; line-height: 1.7; text-align: center; }
+    .form-status { margin-top: 10px; color: #166534; font-size: .7rem; line-height: 1.8; }
+    .form-status:empty { display: none; }
+    .form-status a { color: #166534; font-weight: 800; }
+    .photo-frame { position: relative; display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; overflow: hidden; border: 2px solid #f59e0b; background: #fffaf2; color: #e3a76f; }
+    .photo-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .photo-frame img[hidden] { display: none; }
+    .photo-frame .icon { width: 58%; height: 58%; }
+    .pass-number { margin: 2px 0 0; color: #9a3412; font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .pass-person { display: flex; min-width: 0; align-items: center; gap: 10px; }
+    .pass-person > div { min-width: 0; }
+    .pass-photo { width: 46px; height: 56px; border-radius: 8px; }
+    .photo-field { display: flex; align-items: center; gap: 11px; }
+    .photo-thumb { width: 54px; height: 54px; border-radius: 50%; }
+    .photo-field input[type="file"] { flex: 1; min-width: 0; padding: 6px 8px; cursor: pointer; }
+    .photo-field input[type="file"]::file-selector-button { margin-right: 10px; padding: 6px 12px; border: 0; border-radius: 7px; background: #fff1dc; color: #9a3412; font: inherit; font-weight: 700; cursor: pointer; }
+    .pass-result { margin-top: 16px; padding: 14px; border: 1px solid #f4d6ad; border-radius: 13px; background: #fffaf2; }
+    .pass-result[hidden] { display: none; }
+    .pass-result h3 { margin: 0; color: var(--ink); font-family: var(--serif); font-size: 17px; font-weight: 700; }
+    .pass-result-id { margin: 4px 0 10px; color: #9a3412; font-size: 14px; font-weight: 600; }
+    .pass-result-id strong { color: var(--ink); font-weight: 800; }
+    .pass-result-image { display: block; width: 100%; height: auto; border: 1px solid #f4d6ad; border-radius: 10px; box-shadow: 0 10px 26px rgba(124, 45, 18, .12); }
+    .pass-result-actions { display: grid; gap: 9px; margin-top: 12px; }
+    .pass-result-actions .button { width: 100%; min-height: 50px; padding: 8px 16px; text-align: center; text-decoration: none; cursor: pointer; }
+    .pass-result-actions .button-whatsapp { background: #16a34a; }
+    .pass-result-actions .button-whatsapp:hover { background: #15803d; box-shadow: 0 8px 18px rgba(21, 128, 61, .22); }
+    .pass-result-help { margin: 10px 0 0; color: #4b5563; font-size: 13.5px; line-height: 1.6; text-align: center; }
+    .pass-result-help a { color: #9a3412; font-weight: 700; white-space: nowrap; }
+
+    .trust-strip { padding: 21px 0; border-block: 1px solid var(--line); background: #fff; }
+    .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .trust-card { min-height: 88px; display: flex; align-items: center; gap: 12px; padding: 15px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+    .trust-icon { display: grid; width: 39px; height: 39px; flex: 0 0 auto; place-items: center; border: 1px solid #fed7aa; border-radius: 10px; background: #fff7ed; color: var(--orange-dark); }
+    .trust-value { display: block; color: var(--ink); font-size: .92rem; font-weight: 800; line-height: 1.5; }
+    .trust-caption { display: block; margin-top: 2px; color: #6b7280; font-size: .62rem; line-height: 1.55; }
+
+    .section { padding: 76px 0; }
+    .section-heading { max-width: 680px; margin: 0 auto 34px; text-align: center; }
+    .section-heading h2 { margin: 10px 0 0; color: var(--ink); font-family: var(--serif); font-size: clamp(1.7rem, 3.2vw, 2.45rem); line-height: 1.5; }
+    .section-heading p { margin: 9px auto 0; color: var(--muted); font-size: .81rem; line-height: 1.9; }
+    .pillars-section { background: var(--ivory); }
+    .pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .pillar-card { min-height: 210px; padding: 21px 19px; border: 1px solid var(--line); border-radius: 14px; background: #fff; box-shadow: 0 5px 17px rgba(17, 24, 39, .035); transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
+    .pillar-card:hover { transform: translateY(-3px); border-color: #fdc98b; box-shadow: 0 12px 25px rgba(17, 24, 39, .07); }
+    .pillar-icon { display: grid; width: 43px; height: 43px; place-items: center; border: 1px solid #fed7aa; border-radius: 12px; background: #fff7ed; color: var(--orange-dark); }
+    .pillar-card h3 { margin: 15px 0 0; color: var(--ink); font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+    .pillar-card p { margin: 8px 0 0; color: var(--muted); font-size: .7rem; line-height: 1.85; }
+
+    .footer { padding: 28px 0 22px; border-top: 1px solid var(--line); background: #fff; }
+    .footer-top { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .footer-logo { width: 42px; height: 42px; flex: 0 0 auto; object-fit: contain; }
+    .footer-brand-name { display: block; font-size: .78rem; font-weight: 800; }
+    .footer-motto { display: block; margin-top: 3px; color: #9a4c10; font-size: .59rem; line-height: 1.7; }
+    .footer-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 16px; }
+    .footer-links a { color: #4b5563; font-size: .68rem; text-decoration: none; }
+    .footer-links a:hover { color: var(--orange); }
+    .footer-details { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-top: 18px; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .footer-address { max-width: 560px; margin: 0; color: #4b5563; font-size: .65rem; line-height: 1.8; font-style: normal; }
+    .footer-contact-links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 14px; }
+    .footer-contact-links a { color: #374151; font-size: .64rem; font-weight: 600; overflow-wrap: anywhere; text-decoration: none; }
+    .footer-contact-links a:hover { color: var(--orange); }
+    .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--line); color: #6b7280; font-size: .62rem; }
+    .sankalp-band { padding: 38px 0; border-block: 1px solid #f3d9b4; background: linear-gradient(105deg, #fff5e7, #fffaf2); }
+    .sankalp-inner { display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+    .sankalp-band .eyebrow { color: #9a3412; }
+    .sankalp-band h2 { max-width: 760px; margin: 8px 0 0; color: #451a0b; font-family: var(--serif); font-size: clamp(1.3rem, 2.8vw, 2rem); line-height: 1.55; }
+    .sankalp-band .button { flex: 0 0 auto; }
+
+    @media (max-width: 1050px) {
+      .header-inner { flex-wrap: wrap; }
+      .brand { order: 1; }
+      .header-actions { order: 2; }
+      .header-nav { display: flex; order: 3; flex: 1 0 100%; justify-content: flex-start; gap: 20px; overflow-x: auto; padding-bottom: 9px; }
+      .header-nav a:not(.button) { flex: 0 0 auto; white-space: nowrap; }
+      .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(350px, .92fr); gap: 32px; }
+      .pillar-grid { grid-template-columns: repeat(2, 1fr); }
+      .pillar-card { min-height: 185px; }
+    }
+    @media (max-width: 760px) {
+      html { scroll-padding-top: 112px; }
+      .wrap { width: min(var(--width), calc(100% - 32px)); }
+      .header-inner { min-height: 70px; gap: 10px; }
+      .brand { gap: 8px; }
+      .brand-logo { width: 39px; height: 39px; }
+      .brand-name { font-size: .68rem; }
+      .brand-motto { max-width: 194px; font-size: .48rem; }
+      .header-phone { display: none; }
+      .header-actions { gap: 0; }
+      .header-actions .button { min-height: 39px; padding-inline: 11px; font-size: .65rem; }
+      .header-nav { gap: 17px; padding-bottom: 8px; scrollbar-width: none; }
+      .header-nav::-webkit-scrollbar { display: none; }
+      .header-nav a:not(.button) { font-size: .65rem; }
+      .hero { padding: 38px 0 42px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 29px; }
+      .hero-copy { max-width: none; }
+      h1 { margin-top: 17px; font-size: clamp(2.2rem, 10.5vw, 3.35rem); }
+      .hero-description { margin: 13px 0 17px; font-size: .81rem; }
+      .event-meta { gap: 12px; margin-top: 13px; }
+      .countdown { margin-top: 18px; padding: 13px 12px; }
+      .countdown-unit { padding-inline: 8px; }
+      .countdown-number { font-size: 1.42rem; }
+      .register-card { padding: 15px; border-radius: 15px; }
+      .trust-strip { padding: 15px 0; }
+      .trust-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+      .trust-card { min-height: 78px; gap: 9px; padding: 10px; }
+      .trust-icon { width: 34px; height: 34px; }
+      .trust-value { font-size: .75rem; }
+      .trust-caption { font-size: .58rem; }
+      .section { padding: 56px 0; }
+      .section-heading { margin-bottom: 24px; }
+      .pillar-grid { gap: 10px; }
+      .pillar-card { min-height: 0; padding: 16px; }
+      .pillar-icon { width: 38px; height: 38px; }
+      .pillar-card h3 { margin-top: 11px; font-size: .85rem; }
+      .pillar-card p { font-size: .65rem; }
+      .footer-top { align-items: flex-start; flex-direction: column; gap: 15px; }
+      .footer-links { justify-content: flex-start; gap: 12px; }
+      .footer-details { align-items: flex-start; flex-direction: column; gap: 10px; }
+      .footer-contact-links { justify-content: flex-start; }
+      .footer-bottom { align-items: flex-start; flex-direction: column; gap: 5px; }
+      .sankalp-inner { align-items: stretch; flex-direction: column; gap: 18px; }
+      .sankalp-band .button { align-self: flex-start; }
+    }
+    @media (max-width: 380px) {
+      .brand-motto { max-width: 166px; font-size: .44rem; }
+      .header-actions .button { padding-inline: 8px; font-size: .59rem; }
+      .hero-badge { gap: 6px; padding-inline: 10px; font-size: .63rem; }
+      .trust-icon { display: none; }
+      .trust-card { min-height: 69px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
+    body { font-size: 16px; font-weight: 500; line-height: 1.65; }
+    .eyebrow { font-size: 14px; font-weight: 700; }
+    .button { font-size: 16px; font-weight: 700; }
+    .brand-name { font-size: 15px; }
+    .brand-motto { font-size: 12px; }
+    .header-nav a:not(.button) { font-size: 15px; font-weight: 600; }
+    .header-phone { font-size: 15px; }
+    .header-actions .button { font-size: 15px; }
+    .hero-badge { font-size: 14px; font-weight: 700; }
+    .hero-description { font-size: 17px; font-weight: 600; line-height: 1.65; }
+    .venue-chip, .meta-item { font-size: 15px; font-weight: 600; }
+    .hero-actions .button { font-size: 16px; }
+    .countdown-title { font-size: 14px; font-weight: 700; }
+    .countdown-number { font-size: 28px; }
+    .countdown-label { font-size: 14px; font-weight: 500; }
+    .pass-label, .pass-name-label { font-size: 14px; font-weight: 600; }
+    .pass-title { font-size: 16px; }
+    .pass-year { font-size: 14px; }
+    .pass-details { grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); }
+    .pass-name { max-width: none; font-size: 18px; line-height: 1.4; white-space: normal; overflow-wrap: anywhere; }
+    .pass-meta { font-size: 14px; line-height: 1.45; overflow-wrap: anywhere; }
+    .form-heading h2 { font-size: 18px; }
+    .form-heading p { font-size: 15px; font-weight: 500; line-height: 1.65; }
+    .field label { font-size: 15px; font-weight: 700; }
+    .field input, .field select { font-size: 15px; font-weight: 500; line-height: 1.4; }
+    .field input::placeholder { color: #6b7280; font-weight: 500; opacity: 1; }
+    .field select option { font-size: 15px; font-weight: 500; }
+    .privacy-note, .form-status { font-size: 14px; font-weight: 500; line-height: 1.6; }
+    .trust-value { font-size: 17px; }
+    .trust-caption { font-size: 15px; font-weight: 500; line-height: 1.55; }
+    .section-heading p, .pillar-card p { font-size: 16px; font-weight: 500; line-height: 1.65; }
+    .pillar-card h3 { font-size: 18px; line-height: 1.55; }
+    .footer-brand-name { font-size: 16px; }
+    .footer-motto { font-size: 12px; }
+    .footer-links a, .footer-contact-links a { font-size: 14px; font-weight: 600; }
+    .footer-address { font-size: 15px; font-weight: 500; line-height: 1.65; }
+    .footer-bottom { font-size: 14px; font-weight: 500; }
+    @media (max-width: 760px) {
+      .brand-name { font-size: 12.5px; }
+      .brand-motto { max-width: 145px; font-size: 9.5px; }
+      .header-nav a:not(.button) { font-size: 14px; }
+      .header-actions .button { padding-inline: 9px; font-size: 13.5px; }
+      .hero-badge { font-size: 13px; }
+      .hero-description { font-size: 16px; }
+      .trust-value { font-size: 16px; }
+      .pillar-card h3 { font-size: 17px; }
+      .pillar-card p { font-size: 16px; }
+    }
+    @media (max-width: 380px) {
+      .brand-name { font-size: 12px; }
+      .brand-motto { max-width: 150px; font-size: 9px; }
+      .header-actions .button { padding-inline: 8px; font-size: 13px; }
+      .hero-badge { font-size: 12px; }
+    }
+    .hero { padding: 72px 0 82px; }
+    .trust-strip { padding: 28px 0; }
+    .trust-grid { gap: 18px; }
+    .trust-card { min-height: 104px; padding: 18px; }
+    .section { padding: 96px 0; }
+    .section-heading { margin-bottom: 46px; }
+    .pillar-grid { gap: 22px; }
+    .pillar-card { min-height: 240px; padding: 27px 24px; }
+    .event-info-section { background: #fff; border-block: 1px solid var(--line); }
+    .event-info-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .event-info-card {
+      min-height: 245px;
+      padding: 27px 25px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 7px 22px rgba(17, 24, 39, .045);
+      transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .event-info-card:hover { transform: translateY(-3px); border-color: #fdc98b; box-shadow: 0 13px 28px rgba(17, 24, 39, .075); }
+    .event-info-icon { display: grid; width: 48px; height: 48px; place-items: center; border: 1px solid #fed7aa; border-radius: 13px; background: #fff7ed; color: var(--orange-dark); }
+    .event-info-label { margin: 20px 0 0; color: var(--orange-dark); font-size: 15px; font-weight: 700; }
+    .event-info-card h3 { margin: 7px 0 0; color: var(--ink); font-family: var(--serif); font-size: 20px; line-height: 1.5; }
+    .event-info-card p:last-child { margin: 9px 0 0; color: var(--muted); font-size: 16px; font-weight: 500; line-height: 1.7; }
+    .faq-section { background: var(--ivory); border-block: 1px solid var(--line); }
+    .faq-list { display: grid; max-width: 900px; gap: 14px; margin: 42px auto 0; }
+    .faq-item { overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #fff; transition: border-color .2s ease, box-shadow .2s ease; }
+    .faq-item[open] { border-color: #f3c98f; box-shadow: 0 8px 24px rgba(17, 24, 39, .055); }
+    .faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 21px 24px; color: var(--ink); cursor: pointer; font-size: 17px; font-weight: 700; line-height: 1.55; list-style: none; }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary::after { width: 10px; height: 10px; flex: 0 0 auto; border-right: 2px solid var(--orange); border-bottom: 2px solid var(--orange); content: ""; transform: rotate(45deg) translateY(-2px); transition: transform .2s ease; }
+    .faq-item[open] summary::after { transform: rotate(225deg) translate(-2px, -1px); }
+    .faq-answer { margin: 0; padding: 0 24px 22px; color: var(--muted); font-size: 16px; font-weight: 500; line-height: 1.7; }
+    .faq-answer a { color: var(--orange-dark); font-weight: 700; text-decoration: none; }
+    .faq-answer a:hover { text-decoration: underline; }
+    .sankalp-band { padding: 52px 0; }
+    .footer { padding: 40px 0 32px; }
+    .footer-details { margin-top: 24px; padding-block: 18px; }
+    .footer-bottom { margin-top: 24px; padding-top: 18px; }
+    @media (max-width: 1050px) {
+      .event-info-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 760px) {
+      .hero { padding: 48px 0 56px; }
+      .trust-strip { padding: 22px 0; }
+      .trust-grid { gap: 12px; }
+      .trust-card { min-height: 96px; padding: 14px; }
+      .section { padding: 72px 0; }
+      .section-heading { margin-bottom: 34px; }
+      .pillar-grid { gap: 14px; }
+      .pillar-card { min-height: 0; padding: 21px 19px; }
+      .event-info-grid { grid-template-columns: 1fr; gap: 14px; }
+      .event-info-card { min-height: 0; padding: 23px; }
+      .event-info-label { margin-top: 16px; }
+      .faq-list { gap: 11px; margin-top: 30px; }
+      .faq-item summary { gap: 14px; padding: 18px; font-size: 16px; }
+      .faq-answer { padding: 0 18px 19px; }
+      .sankalp-band { padding: 42px 0; }
+      .footer { padding: 34px 0 27px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#event" aria-label="राष्ट्रीय हिन्दू रक्षा परिषद, आयोजन पृष्ठ">
+        <img class="brand-logo" src="rhrp-logo.png" alt="राष्ट्रीय हिन्दू रक्षा परिषद">
+        <span>
+          <span class="brand-name">राष्ट्रीय हिन्दू रक्षा परिषद</span>
+          <span class="brand-motto">योगक्षेमो नः कल्पताम् • सनातन की रक्षा ही राष्ट्र की रक्षा है</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="मुख्य अनुभाग">
+        <a href="#event">आयोजन</a>
+        <a href="#pillars">मुख्य स्तम्भ</a>
+        <a href="#contact">संपर्क</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+917054219977" aria-label="हेल्पलाइन +91 70542 19977 पर कॉल करें">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 8.9a16 16 0 0 0 6 6l1.2-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.8 2.1Z"/></svg>
+          +91 70542 19977
+        </a>
+        <a class="button" href="#register">निःशुल्क पंजीकरण <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="event">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge"><span class="badge-dot" aria-hidden="true"></span>॥ जय सनातन ॥ • 24 जनवरी 2027 • लखनऊ</div>
+          <h1>सामाजिक समरसता <span>महायज्ञ 2027</span></h1>
+          <p class="hero-description">जाति-भेद और ऊँच-नीच से ऊपर उठकर, समान सम्मान और भाईचारे के सूत्र में समाज को जोड़ने का साझा संकल्प। इस परिवर्तन का हिस्सा बनें।</p>
+          <div class="venue-chip">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ
+          </div>
+          <div class="event-meta">
+            <div class="meta-item">
+              <span class="meta-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg></span>
+              24 जनवरी 2027 · प्रातः 9:00 बजे
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a class="button" href="#register">निःशुल्क पंजीकरण करें <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="#pillars">मुख्य स्तम्भ देखें</a>
+          </div>
+          <div class="countdown" aria-label="महायज्ञ आरंभ होने तक का समय">
+            <p class="countdown-title" id="countdown-title">महायज्ञ आरंभ होने में शेष</p>
+            <div class="countdown-grid">
+              <div class="countdown-unit"><span class="countdown-number" id="cd-days">--</span><span class="countdown-label">दिन</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-hours">--</span><span class="countdown-label">घंटे</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-minutes">--</span><span class="countdown-label">मिनट</span></div>
+              <div class="countdown-unit"><span class="countdown-number" id="cd-seconds">--</span><span class="countdown-label">सेकंड</span></div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="register-card" id="register" aria-label="सहभागिता पास पंजीकरण">
+          <div class="pass-preview">
+            <div class="pass-top">
+              <div class="pass-brand">
+                <img class="pass-logo" src="rhrp-logo.png" alt="राष्ट्रीय हिन्दू रक्षा परिषद">
+                <div>
+                  <p class="pass-label">डिजिटल सहभागिता पास</p>
+                  <p class="pass-title">मैं भी सनातनी पास</p>
+                  <p class="pass-number" id="preview-pass-id">पास संख्या: RHRP-2027-00001</p>
+                </div>
+              </div>
+              <span class="pass-year">2027</span>
+            </div>
+            <div class="pass-details">
+              <div class="pass-person">
+                <span class="photo-frame pass-photo" aria-hidden="true">
+                  <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 16 0v1"/></svg>
+                  <img id="preview-photo" alt="" hidden>
+                </span>
+                <div>
+                  <span class="pass-name-label">सहभागी का नाम</span>
+                  <span class="pass-name" id="preview-name">आपका शुभ नाम</span>
+                </div>
+              </div>
+              <div>
+                <span class="pass-name-label">जिला · संख्या · श्रेणी</span>
+                <span class="pass-meta" id="preview-meta">लखनऊ · 1 सहभागी · यज्ञोपवीत एवं शिखा संस्कार</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-heading">
+            <h2>अपनी सहभागिता दर्ज करें</h2>
+            <p>विवरण भरें और डिजिटल पास का पूर्वावलोकन तुरंत देखें।</p>
+          </div>
+          <form id="registration-form">
+            <div class="form-grid">
+              <div class="field field-wide">
+                <label for="full-name">पूरा नाम *</label>
+                <input id="full-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="अपना पूरा नाम लिखें" required>
+              </div>
+              <div class="field field-wide">
+                <label for="phone">मोबाइल / WhatsApp नंबर *</label>
+                <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9]{10}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर" required>
+              </div>
+              <div class="field">
+                <label for="district">आपका जिला *</label>
+                <input id="district" name="district" type="text" autocomplete="address-level2" maxlength="60" placeholder="जैसे लखनऊ" required>
+              </div>
+              <div class="field">
+                <label for="participants">सहभागी संख्या</label>
+                <select id="participants" name="participants">
+                  <option value="1 सहभागी">1 सहभागी</option>
+                  <option value="2–4 सहभागी">2–4 सहभागी</option>
+                  <option value="5+ सहभागी">5+ सहभागी / समूह</option>
+                </select>
+              </div>
+              <div class="field field-wide">
+                <label for="category">सहभागिता श्रेणी</label>
+                <select id="category" name="category">
+                  <option value="यज्ञोपवीत एवं शिखा संस्कार">यज्ञोपवीत एवं शिखा संस्कार</option>
+                  <option value="स्वयं सेवा">स्वयं सेवा</option>
+                </select>
+              </div>
+              <div class="field field-wide">
+                <label for="photo">अपनी फोटो अपलोड करें (Photo) *</label>
+                <div class="photo-field">
+                  <span class="photo-frame photo-thumb" aria-hidden="true">
+                    <svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a7 7 0 0 1 16 0v1"/></svg>
+                    <img id="photo-thumb" alt="" hidden>
+                  </span>
+                  <input id="photo" name="photo" type="file" accept="image/*" required>
+                </div>
+              </div>
+            </div>
+            <button class="button submit-button" type="submit">अपना स्थान सुरक्षित करें <span aria-hidden="true">→</span></button>
+            <p class="privacy-note">यह पास पूर्वावलोकन आपके ब्राउज़र में बनता है। अंतिम सहभागिता हेतु विवरण WhatsApp पर भेजें या हेल्पलाइन से संपर्क करें।</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <section class="pass-result" id="pass-result" aria-labelledby="pass-result-title" hidden>
+            <h3 id="pass-result-title">आपका डिजिटल सहभागिता पास तैयार है</h3>
+            <p class="pass-result-id">पास संख्या: <strong id="result-pass-id"></strong></p>
+            <img class="pass-result-image" id="pass-result-image" alt="आपका डिजिटल सहभागिता पास कार्ड">
+            <div class="pass-result-actions">
+              <a class="button" id="download-pass" href="#" download="RHRP-Sahbhagita-Pass.png">पास कार्ड डाउनलोड करें (Download Pass PNG)</a>
+              <button class="button button-whatsapp" id="share-pass" type="button">WhatsApp पर पास भेजें</button>
+            </div>
+            <p class="pass-result-help">कंप्यूटर पर: पहले पास डाउनलोड करें, फिर WhatsApp चैट में संलग्न करें।<br>सहायता: <a href="tel:+917054219977">+91 70542 19977</a> · <a href="tel:+918354005477">+91 83540 05477</a></p>
+          </section>
+        </aside>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="आयोजन के प्रमुख आयाम">
+      <div class="wrap trust-grid">
+        <article class="trust-card">
+          <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+          <span><span class="trust-value">20,000+</span><span class="trust-caption">सहभागिता लक्ष्य</span></span>
+        </article>
+        <article class="trust-card">
+          <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <span><span class="trust-value">5,000+</span><span class="trust-caption">सक्रिय कार्यकर्ता</span></span>
+        </article>
+        <article class="trust-card">
+          <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
+          <span><span class="trust-value">वैदिक यज्ञोपवीत</span><span class="trust-caption">व शिखा संस्कार</span></span>
+        </article>
+        <article class="trust-card">
+          <span class="trust-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M18 8v6m-3-3h6"/></svg></span>
+          <span><span class="trust-value">जाति-भेद मुक्त समाज</span><span class="trust-caption">एकता और समानता का संकल्प</span></span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section pillars-section" id="pillars">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">समानता से समरसता तक</span>
+          <h2>मुख्य स्तम्भ</h2>
+          <p>आस्था, संस्कार, सेवा और परस्पर सम्मान के साथ समाज को जोड़ने की दिशा में हमारे साझा प्रयास।</p>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v1"/></svg></span>
+            <h3>एक जाति, एक समाज, एक सनातन</h3>
+            <p>जाति-भेद से ऊपर, प्रत्येक व्यक्ति के सम्मान और भाईचारे का साझा संकल्प।</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
+            <h3>यज्ञोपवीत एवं शिखा संस्कार</h3>
+            <p>यज्ञोपवीत एवं शिखा संस्कारों के लिए आचार्य-मार्गदर्शित वैदिक व्यवस्था।</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg></span>
+            <h3>“मैं भी सनातनी” जन-अभियान</h3>
+            <p>परिवारों और युवाओं की सहभागिता से सांस्कृतिक एकता का जन-संदेश।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section event-info-section" id="highlights" aria-labelledby="highlights-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">सहभागिता की रूपरेखा</span>
+          <h2 id="highlights-title">आयोजन की मुख्य बातें</h2>
+          <p>एक दिन का आयोजन, जिसमें सामूहिक संकल्प, समरस सहभागिता और वैदिक परंपराओं को स्थान दिया गया है।</p>
+        </div>
+        <div class="event-info-grid">
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <p class="event-info-label">स्थान और समय</p>
+            <h3>जनेश्वर मिश्र पार्क</h3>
+            <p>गोमती नगर, लखनऊ<br>24 जनवरी 2027 · प्रातः 9:00 बजे</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 8v6m-3-3h6"/></svg></span>
+            <p class="event-info-label">सबका स्वागत</p>
+            <h3>समरस सहभागिता</h3>
+            <p>समाज के सभी वर्गों और परिवारों के लिए समान गरिमा के साथ जुड़ने का अवसर।</p>
+          </article>
+          <article class="event-info-card">
+            <span class="event-info-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 7h14M7 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM17 7c0 4-2 6-4 7h8c-2-1-4-3-4-7ZM8 21h8"/></svg></span>
+            <p class="event-info-label">संस्कार व्यवस्था</p>
+            <h3>वैदिक परंपराएँ</h3>
+            <p>यज्ञोपवीत एवं शिखा संस्कार के इच्छुक सहभागियों के लिए मार्गदर्शन उपलब्ध रहेगा।</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <span class="eyebrow">आपकी जानकारी के लिए</span>
+          <h2 id="faq-title">प्रायः पूछे जाने वाले प्रश्न</h2>
+          <p>पंजीकरण और आयोजन में सहभागिता से जुड़ी आवश्यक जानकारी।</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>क्या पंजीकरण निःशुल्क है?</summary>
+            <p class="faq-answer">हाँ, पंजीकरण निःशुल्क है। फॉर्म में अपनी जानकारी भरें; सबमिट करने पर विवरण WhatsApp के माध्यम से आयोजन टीम को भेजने का विकल्प खुलेगा।</p>
+          </details>
+          <details class="faq-item">
+            <summary>इस आयोजन में कौन भाग ले सकता है?</summary>
+            <p class="faq-answer">समाज के सभी इच्छुक व्यक्ति और परिवार समरसता महायज्ञ में सहभागी बन सकते हैं। संस्कारों के संबंध में मार्गदर्शन के लिए आयोजन टीम से संपर्क करें।</p>
+          </details>
+          <details class="faq-item">
+            <summary>आयोजन कब और कहाँ होगा?</summary>
+            <p class="faq-answer">आयोजन 24 जनवरी 2027 को प्रातः 9:00 बजे, जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ में होगा।</p>
+          </details>
+          <details class="faq-item">
+            <summary>परिवार या समूह के साथ पंजीकरण कैसे करें?</summary>
+            <p class="faq-answer">फॉर्म में सहभागी संख्या चुनें और अपना विवरण सबमिट करें। पाँच या अधिक सहभागियों वाले समूह के लिए सहायता चाहिए तो <a href="tel:+917054219977">+91 70542 19977</a> पर कॉल करें।</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="sankalp-band" aria-labelledby="sankalp-title">
+      <div class="wrap sankalp-inner">
+        <div>
+          <span class="eyebrow">हमारा संकल्प</span>
+          <h2 id="sankalp-title">भेदभाव मिटाएं, भाईचारा बढ़ाएं — समाज जोड़ो, समाज तोड़ो मत</h2>
+        </div>
+        <a class="button" href="#register">निःशुल्क पंजीकरण <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="footer-brand" href="#event">
+          <img class="footer-logo" src="rhrp-logo.png" alt="राष्ट्रीय हिन्दू रक्षा परिषद">
+          <span>
+            <span class="footer-brand-name">राष्ट्रीय हिन्दू रक्षा परिषद (RHRP)</span>
+            <span class="footer-motto">योगक्षेमो नः कल्पताम् • सनातन की रक्षा ही राष्ट्र की रक्षा है</span>
+          </span>
+        </a>
+        <nav class="footer-links" aria-label="नीतियाँ और आयोजन अनुभाग">
+          <a href="https://www.rhrp.in/privacy-policy">गोपनीयता नीति</a>
+          <a href="https://www.rhrp.in/terms">नियम एवं शर्तें</a>
+          <a href="#pillars">मुख्य स्तम्भ</a>
+          <a href="#highlights">आयोजन विवरण</a>
+          <a href="#faq">सामान्य प्रश्न</a>
+          <a href="#event">आयोजन</a>
+        </nav>
+      </div>
+      <div class="footer-details">
+        <address class="footer-address">लखनऊ कार्यालय: 1st Floor, 3/180, Vibhav Khand - 3, Near Kathauta Square, Gomti Nagar, Lucknow – 226010.</address>
+        <div class="footer-contact-links" aria-label="RHRP संपर्क">
+          <a href="tel:+917054219977">+91 70542 19977</a>
+          <a href="tel:+918354005477">+91 83540 05477</a>
+          <a href="mailto:rashtriyahindurakshaparishad@gmail.com">rashtriyahindurakshaparishad@gmail.com</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 राष्ट्रीय हिन्दू रक्षा परिषद। सर्वाधिकार सुरक्षित।</span>
+        <span>सामाजिक समरसता महायज्ञ · लखनऊ</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const GOOGLE_SHEET_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbwQ_G1vVEwRS7erXxiXLnVEpldycezMZgEA46z2y9w_nXpUTmqpN_XqmHS-BN-Ed1g/exec";
+
+    (() => {
+      const eventTime = new Date("2027-01-24T09:00:00+05:30").getTime();
+      const countdownTitle = document.getElementById("countdown-title");
+      const countdown = {
+        days: document.getElementById("cd-days"),
+        hours: document.getElementById("cd-hours"),
+        minutes: document.getElementById("cd-minutes"),
+        seconds: document.getElementById("cd-seconds")
+      };
+
+      function updateCountdown() {
+        const remaining = eventTime - Date.now();
+        if (remaining <= 0) {
+          countdownTitle.textContent = "महायज्ञ का शुभारंभ हो चुका है";
+          Object.values(countdown).forEach((part) => { part.textContent = "00"; });
+          return;
+        }
+
+        countdown.days.textContent = String(Math.floor(remaining / 86400000)).padStart(2, "0");
+        countdown.hours.textContent = String(Math.floor((remaining % 86400000) / 3600000)).padStart(2, "0");
+        countdown.minutes.textContent = String(Math.floor((remaining % 3600000) / 60000)).padStart(2, "0");
+        countdown.seconds.textContent = String(Math.floor((remaining % 60000) / 1000)).padStart(2, "0");
+      }
+
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+
+      const form = document.getElementById("registration-form");
+      const nameInput = document.getElementById("full-name");
+      const phoneInput = document.getElementById("phone");
+      const districtInput = document.getElementById("district");
+      const participantInput = document.getElementById("participants");
+      const categoryInput = document.getElementById("category");
+      const passName = document.getElementById("preview-name");
+      const passMeta = document.getElementById("preview-meta");
+      const formStatus = document.getElementById("form-status");
+
+      function updatePassPreview() {
+        passName.textContent = nameInput.value.trim() || "आपका शुभ नाम";
+        const district = districtInput.value.trim() || "लखनऊ";
+        passMeta.textContent = `${district} · ${participantInput.value} · ${categoryInput.value}`;
+      }
+
+      [nameInput, districtInput].forEach((input) => input.addEventListener("input", updatePassPreview));
+      [participantInput, categoryInput].forEach((input) => input.addEventListener("change", updatePassPreview));
+
+      function trackLeadIntent() {
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "generate_lead", { method: "digital_pass" });
+        }
+        if (typeof window.fbq === "function") {
+          window.fbq("track", "Lead");
+        }
+      }
+
+      /* ---------- Photo upload ---------- */
+      const photoInput = document.getElementById("photo");
+      const photoThumb = document.getElementById("photo-thumb");
+      const previewPhoto = document.getElementById("preview-photo");
+      let photoUrl = "";
+      let photoImage = null;
+
+      function loadImage(src) {
+        return new Promise((resolve, reject) => {
+          const img = new Image();
+          img.onload = () => resolve(img);
+          img.onerror = reject;
+          img.src = src;
+        });
+      }
+
+      function setPhotoPreviews(src) {
+        [photoThumb, previewPhoto].forEach((img) => {
+          if (src) { img.src = src; img.hidden = false; }
+          else { img.removeAttribute("src"); img.hidden = true; }
+        });
+      }
+
+      function rejectPhoto(message) {
+        photoImage = null;
+        setPhotoPreviews("");
+        photoInput.setCustomValidity(message);
+        photoInput.reportValidity();
+      }
+
+      photoInput.addEventListener("change", async () => {
+        const file = photoInput.files && photoInput.files[0];
+        photoInput.setCustomValidity("");
+        photoImage = null;
+        if (photoUrl) URL.revokeObjectURL(photoUrl);
+        photoUrl = "";
+        if (!file) { setPhotoPreviews(""); return; }
+        if (file.type && !file.type.startsWith("image/")) {
+          rejectPhoto("कृपया केवल फोटो (image) फ़ाइल चुनें।");
+          return;
+        }
+        const url = URL.createObjectURL(file);
+        photoUrl = url;
+        try {
+          const img = await loadImage(url);
+          if (photoUrl !== url) return;
+          photoImage = img;
+          setPhotoPreviews(url);
+        } catch {
+          rejectPhoto("यह फोटो खुल नहीं पाई, कृपया JPG या PNG फोटो चुनें।");
+        }
+      });
+
+      /* ---------- Pass card (canvas) ---------- */
+      const CARD_W = 1200;
+      const CARD_H = 820;
+      const CARD_SCALE = 2;
+      const sansFont = (weight, size) => `${weight} ${size}px "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif`;
+      const serifFont = (weight, size) => `${weight} ${size}px "Noto Serif Devanagari", "Noto Sans Devanagari", "Nirmala UI", serif`;
+      let logoPromise = null;
+
+      function loadLogo() {
+        if (!logoPromise) logoPromise = loadImage("rhrp-logo.png").catch(() => null);
+        return logoPromise;
+      }
+
+      function loadCardFonts() {
+        if (!document.fonts || !document.fonts.load) return Promise.resolve();
+        const sample = "राष्ट्रीय हिन्दू RHRP-2027 +91 0123456789";
+        const fonts = [serifFont(800, 46), serifFont(700, 28), sansFont(800, 32), sansFont(700, 24), sansFont(600, 20)];
+        return Promise.all(fonts.map((font) => document.fonts.load(font, sample).catch(() => null)));
+      }
+
+      function roundRectPath(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      }
+
+      function splitGraphemes(text) {
+        if (window.Intl && Intl.Segmenter) {
+          return Array.from(new Intl.Segmenter("hi", { granularity: "grapheme" }).segment(text), (part) => part.segment);
+        }
+        return Array.from(text);
+      }
+
+      function truncateToWidth(ctx, text, maxWidth) {
+        if (ctx.measureText(text).width <= maxWidth) return text;
+        const parts = splitGraphemes(text);
+        while (parts.length && ctx.measureText(parts.join("") + "…").width > maxWidth) parts.pop();
+        return parts.join("") + "…";
+      }
+
+      function wrapLines(ctx, text, maxWidth, maxLines) {
+        if (maxLines <= 1) return [truncateToWidth(ctx, text, maxWidth)];
+        const words = text.split(/\s+/).filter(Boolean);
+        const lines = [];
+        let current = "";
+        for (let i = 0; i < words.length; i += 1) {
+          const test = current ? `${current} ${words[i]}` : words[i];
+          if (!current || ctx.measureText(test).width <= maxWidth) { current = test; continue; }
+          lines.push(current);
+          current = words[i];
+          if (lines.length === maxLines - 1) { current = words.slice(i).join(" "); break; }
+        }
+        lines.push(current);
+        return lines.map((line) => truncateToWidth(ctx, line, maxWidth));
+      }
+
+      function fitFontSize(ctx, text, weight, maxSize, minSize, maxWidth) {
+        for (let size = maxSize; size > minSize; size -= 2) {
+          ctx.font = sansFont(weight, size);
+          if (ctx.measureText(text).width <= maxWidth) return size;
+        }
+        return minSize;
+      }
+
+      function drawCover(ctx, img, x, y, w, h) {
+        const iw = img.naturalWidth;
+        const ih = img.naturalHeight;
+        const scale = Math.max(w / iw, h / ih);
+        const sw = w / scale;
+        const sh = h / scale;
+        ctx.drawImage(img, (iw - sw) / 2, (ih - sh) * 0.3, sw, sh, x, y, w, h);
+      }
+
+      function drawCenteredSegments(ctx, segments, centerX, baseline, maxWidth, size) {
+        let fontSize = size;
+        const measure = () => segments.reduce((sum, [text, , weight]) => {
+          ctx.font = sansFont(weight, fontSize);
+          return sum + ctx.measureText(text).width;
+        }, 0);
+        while (fontSize > 14 && measure() > maxWidth) fontSize -= 1;
+        let x = centerX - measure() / 2;
+        ctx.textAlign = "left";
+        segments.forEach(([text, color, weight]) => {
+          ctx.font = sansFont(weight, fontSize);
+          ctx.fillStyle = color;
+          ctx.fillText(text, x, baseline);
+          x += ctx.measureText(text).width;
+        });
+      }
+
+      function drawPassCard(canvas, data, logo) {
+        const ctx = canvas.getContext("2d");
+        ctx.setTransform(CARD_SCALE, 0, 0, CARD_SCALE, 0, 0);
+        ctx.clearRect(0, 0, CARD_W, CARD_H);
+        ctx.textBaseline = "alphabetic";
+        ctx.textAlign = "left";
+        ctx.imageSmoothingQuality = "high";
+
+        // Ivory background with soft rings
+        const bg = ctx.createLinearGradient(0, 0, CARD_W, CARD_H);
+        bg.addColorStop(0, "#fffdf9");
+        bg.addColorStop(1, "#fff3e0");
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, CARD_W, CARD_H);
+        ctx.strokeStyle = "rgba(217, 119, 6, .1)";
+        ctx.lineWidth = 2;
+        [150, 215].forEach((r) => { ctx.beginPath(); ctx.arc(CARD_W - 70, 600, r, 0, Math.PI * 2); ctx.stroke(); });
+
+        // Top header bar
+        const header = ctx.createLinearGradient(0, 0, CARD_W, 0);
+        header.addColorStop(0, "#9a3412");
+        header.addColorStop(0.55, "#ea580c");
+        header.addColorStop(1, "#f59e0b");
+        ctx.fillStyle = header;
+        ctx.fillRect(0, 0, CARD_W, 180);
+        ctx.fillStyle = "#fcd34d";
+        ctx.fillRect(0, 176, CARD_W, 4);
+
+        ctx.beginPath();
+        ctx.arc(112, 90, 64, 0, Math.PI * 2);
+        ctx.fillStyle = "#fffdf9";
+        ctx.fill();
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = "#fcd34d";
+        ctx.stroke();
+        if (logo) {
+          const s = Math.min(100 / logo.naturalWidth, 100 / logo.naturalHeight);
+          const lw = logo.naturalWidth * s;
+          const lh = logo.naturalHeight * s;
+          ctx.drawImage(logo, 112 - lw / 2, 90 - lh / 2, lw, lh);
+        } else {
+          ctx.font = '62px "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif';
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText("🚩", 112, 94);
+          ctx.textAlign = "left";
+          ctx.textBaseline = "alphabetic";
+        }
+
+        ctx.fillStyle = "#ffffff";
+        ctx.font = serifFont(800, 46);
+        ctx.fillText("राष्ट्रीय हिन्दू रक्षा परिषद", 206, 74);
+        ctx.fillStyle = "rgba(255, 255, 255, .86)";
+        ctx.font = sansFont(600, 20);
+        ctx.fillText("Rashtriya Hindu Raksha Parishad", 208, 108);
+        ctx.fillStyle = "#fff3c4";
+        ctx.font = serifFont(700, 28);
+        ctx.fillText("सामाजिक समरसता महायज्ञ 2027", 206, 152);
+
+        // Sub-header strip
+        ctx.fillStyle = "#fff1dc";
+        ctx.fillRect(0, 180, CARD_W, 74);
+        ctx.fillStyle = "#f4d6ad";
+        ctx.fillRect(0, 252, CARD_W, 2);
+        ctx.font = sansFont(700, 24);
+        ctx.fillStyle = "#9a3412";
+        const idLabel = "पास संख्या: ";
+        ctx.fillText(idLabel, 50, 228);
+        const idLabelWidth = ctx.measureText(idLabel).width;
+        ctx.font = sansFont(800, 26);
+        ctx.fillStyle = "#111827";
+        ctx.fillText(data.passId, 50 + idLabelWidth, 228);
+
+        ctx.font = sansFont(800, 23);
+        const badgeText = "सहभागिता पास";
+        const badgeW = ctx.measureText(badgeText).width + 60;
+        const badgeX = CARD_W - 50 - badgeW;
+        const badge = ctx.createLinearGradient(badgeX, 0, badgeX + badgeW, 0);
+        badge.addColorStop(0, "#ea580c");
+        badge.addColorStop(1, "#c2410c");
+        roundRectPath(ctx, badgeX, 193, badgeW, 48, 24);
+        ctx.fillStyle = badge;
+        ctx.fill();
+        ctx.fillStyle = "#ffffff";
+        ctx.textAlign = "center";
+        ctx.fillText(badgeText, badgeX + badgeW / 2, 226);
+        ctx.textAlign = "left";
+
+        // Photo frame (left column)
+        const frame = { x: 50, y: 290, w: 280, h: 360 };
+        ctx.save();
+        ctx.shadowColor = "rgba(124, 45, 18, .18)";
+        ctx.shadowBlur = 18;
+        ctx.shadowOffsetY = 6;
+        roundRectPath(ctx, frame.x, frame.y, frame.w, frame.h, 16);
+        ctx.fillStyle = "#ffffff";
+        ctx.fill();
+        ctx.restore();
+        roundRectPath(ctx, frame.x, frame.y, frame.w, frame.h, 16);
+        ctx.lineWidth = 4;
+        ctx.strokeStyle = "#d97706";
+        ctx.stroke();
+        ctx.save();
+        roundRectPath(ctx, frame.x + 12, frame.y + 12, frame.w - 24, frame.h - 24, 10);
+        ctx.clip();
+        drawCover(ctx, data.photo, frame.x + 12, frame.y + 12, frame.w - 24, frame.h - 24);
+        ctx.restore();
+
+        // Details (right column)
+        const detailX = 380;
+        const detailW = CARD_W - 50 - detailX;
+        const rows = [
+          { label: "नाम", value: data.name, lines: 1, size: 36 },
+          { label: "पता", value: data.district, lines: 2, size: 32 },
+          { label: "सम्पर्क", value: data.phone, lines: 1, size: 32 },
+          { label: "श्रेणी", value: data.category, lines: 1, size: 32 }
+        ];
+        let y = 292;
+        rows.forEach((row, index) => {
+          ctx.font = sansFont(700, 20);
+          ctx.fillStyle = "#9a3412";
+          ctx.fillText(`${row.label}:`, detailX, y + 20);
+          const size = row.lines === 1 ? fitFontSize(ctx, row.value, 800, row.size, 24, detailW) : row.size;
+          ctx.font = sansFont(800, size);
+          ctx.fillStyle = "#111827";
+          const lines = wrapLines(ctx, row.value, detailW, row.lines);
+          lines.forEach((line, i) => ctx.fillText(line, detailX, y + 60 + i * 40));
+          y += 60 + (lines.length - 1) * 40 + 16;
+          if (index < rows.length - 1) {
+            ctx.fillStyle = "#f3dfc5";
+            ctx.fillRect(detailX, y, detailW, 2);
+            y += 16;
+          }
+        });
+
+        // Bottom footer strip
+        const footer = ctx.createLinearGradient(0, 0, CARD_W, 0);
+        footer.addColorStop(0, "#7c2d12");
+        footer.addColorStop(1, "#9a3412");
+        ctx.fillStyle = footer;
+        ctx.fillRect(0, 700, CARD_W, CARD_H - 700);
+        ctx.fillStyle = "#fcd34d";
+        ctx.fillRect(0, 700, CARD_W, 4);
+        drawCenteredSegments(ctx, [
+          ["स्थान: ", "#fcd34d", 800],
+          ["जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ", "#ffffff", 700],
+          ["   |   ", "rgba(255, 255, 255, .55)", 700],
+          ["दिनांक: ", "#fcd34d", 800],
+          ["24 जनवरी 2027 (प्रातः 9:00 बजे)", "#ffffff", 700]
+        ], CARD_W / 2, 756, CARD_W - 160, 24);
+        ctx.font = sansFont(600, 19);
+        ctx.fillStyle = "rgba(255, 255, 255, .82)";
+        ctx.textAlign = "center";
+        ctx.fillText("हेल्पलाइन: +91 70542 19977  ·  +91 83540 05477", CARD_W / 2, 796);
+        ctx.textAlign = "left";
+
+        // Outer gold border
+        ctx.lineWidth = 6;
+        ctx.strokeStyle = "#d97706";
+        ctx.strokeRect(3, 3, CARD_W - 6, CARD_H - 6);
+      }
+
+      function canvasToBlob(canvas) {
+        return new Promise((resolve, reject) => {
+          try {
+            canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error("PNG export failed"))), "image/png");
+          } catch (error) {
+            reject(error);
+          }
+        });
+      }
+
+      async function createPassImage(data) {
+        await loadCardFonts();
+        const logo = await loadLogo();
+        const render = (emblem) => {
+          const canvas = document.createElement("canvas");
+          canvas.width = CARD_W * CARD_SCALE;
+          canvas.height = CARD_H * CARD_SCALE;
+          drawPassCard(canvas, data, emblem);
+          return canvasToBlob(canvas);
+        };
+        try {
+          return await render(logo);
+        } catch (error) {
+          // If the logo taints the canvas (e.g. page opened via file://), redraw on a fresh canvas with the 🚩 emblem.
+          if (!logo) throw error;
+          return render(null);
+        }
+      }
+
+      /* ---------- Result screen ---------- */
+      const passResult = document.getElementById("pass-result");
+      const resultImage = document.getElementById("pass-result-image");
+      const resultPassId = document.getElementById("result-pass-id");
+      const downloadLink = document.getElementById("download-pass");
+      const shareButton = document.getElementById("share-pass");
+      const submitButton = form.querySelector(".submit-button");
+      const previewPassId = document.getElementById("preview-pass-id");
+      let passBlobUrl = "";
+      let passFile = null;
+      let passShareText = "";
+
+      function showPassResult(blob, data) {
+        if (passBlobUrl) URL.revokeObjectURL(passBlobUrl);
+        passBlobUrl = URL.createObjectURL(blob);
+        const serial = data.passId.split("-").pop();
+        const fileName = `RHRP-Sahbhagita-Pass-${serial}.png`;
+        passFile = new File([blob], fileName, { type: "image/png" });
+        passShareText = [
+          "॥ जय सनातन ॥",
+          "मेरा डिजिटल सहभागिता पास — सामाजिक समरसता महायज्ञ 2027",
+          `पास संख्या: ${data.passId}`,
+          `नाम: ${data.name}`,
+          `पता: ${data.district}`,
+          `सम्पर्क: ${data.phone}`,
+          `श्रेणी: ${data.category}`,
+          "स्थान: जनेश्वर मिश्र पार्क, गोमती नगर, लखनऊ",
+          "दिनांक: 24 जनवरी 2027 (प्रातः 9:00 बजे)",
+          "हेल्पलाइन: +91 70542 19977, +91 83540 05477"
+        ].join("\n");
+
+        resultImage.src = passBlobUrl;
+        resultPassId.textContent = data.passId;
+        downloadLink.href = passBlobUrl;
+        downloadLink.download = fileName;
+        previewPassId.textContent = `पास संख्या: ${data.passId}`;
+        passResult.hidden = false;
+        formStatus.textContent = data.offline
+          ? `आपका पास कार्ड (पास संख्या ${data.passId}) तैयार है, पर नेटवर्क समस्या के कारण पंजीकरण सर्वर तक नहीं पहुँचा। कृपया पास WhatsApp पर भेजें या +91 70542 19977 पर कॉल करें।`
+          : `आपका पास कार्ड (पास संख्या ${data.passId}) तैयार है। नीचे से डाउनलोड करें या WhatsApp पर भेजें।`;
+        passResult.scrollIntoView({ block: "start" });
+      }
+
+      function isMobileDevice() {
+        return /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)
+          || (navigator.maxTouchPoints > 1 && /Macintosh/i.test(navigator.userAgent));
+      }
+
+      shareButton.addEventListener("click", async () => {
+        if (!passFile) return;
+        if (isMobileDevice() && navigator.share && navigator.canShare && navigator.canShare({ files: [passFile] })) {
+          try {
+            await navigator.share({ files: [passFile], title: "RHRP डिजिटल सहभागिता पास", text: passShareText });
+            return;
+          } catch (error) {
+            if (error && error.name === "AbortError") return;
+          }
+        }
+        window.open(`https://wa.me/917054219977?text=${encodeURIComponent(passShareText)}`, "_blank", "noopener");
+      });
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        if (!photoImage) {
+          rejectPhoto("कृपया अपनी फोटो अपलोड करें।");
+          return;
+        }
+
+        const submitLabel = submitButton.innerHTML;
+        submitButton.disabled = true;
+        submitButton.setAttribute("aria-busy", "true");
+        submitButton.textContent = "पंजीकरण हो रहा है...";
+        formStatus.textContent = "आपका पंजीकरण दर्ज हो रहा है…";
+        const data = {
+          passId: "",
+          offline: false,
+          name: nameInput.value.trim(),
+          district: districtInput.value.trim(),
+          phone: phoneInput.value.trim(),
+          category: categoryInput.value,
+          participants: participantInput.value,
+          photo: photoImage
+        };
+
+        try {
+          // Start loading fonts/logo while waiting for the serial number.
+          const assetsReady = Promise.all([loadCardFonts(), loadLogo()]);
+          const serverPassId = await registerWithSheet(data);
+          if (serverPassId) {
+            data.passId = serverPassId;
+          } else {
+            data.passId = nextLocalPassId();
+            data.offline = true;
+          }
+          formStatus.textContent = "आपका पास कार्ड बन रहा है…";
+          await assetsReady;
+          const blob = await createPassImage(data);
+          showPassResult(blob, data);
+          trackLeadIntent();
+        } catch {
+          formStatus.textContent = "पास कार्ड नहीं बन सका। कृपया पुनः प्रयास करें या +91 70542 19977 पर कॉल करें।";
+        } finally {
+          submitButton.innerHTML = submitLabel;
+          submitButton.removeAttribute("aria-busy");
+          submitButton.disabled = false;
+        }
+      });
+
+      /* ---------- Google Sheets webhook ---------- */
+      function getTrackingParams() {
+        const params = new URLSearchParams(window.location.search);
+        return {
+          utm_source: params.get("utm_source") || "direct",
+          utm_campaign: params.get("utm_campaign") || "mahayagya_2027",
+          gclid: params.get("gclid") || "",
+          fbclid: params.get("fbclid") || ""
+        };
+      }
+
+      const SHEET_TIMEOUT_MS = 15000;
+      const PASS_ID_PATTERN = /^RHRP-2027-\d{5,}$/;
+      const LOCAL_COUNTER_KEY = "rhrp_pass_counter_2027";
+      let memoryCounter = 0;
+
+      function formatPassId(number) {
+        return `RHRP-2027-${String(number).padStart(5, "0")}`;
+      }
+
+      // Used only when the Google Sheet cannot be reached.
+      function nextLocalPassId() {
+        let next;
+        try {
+          next = (parseInt(localStorage.getItem(LOCAL_COUNTER_KEY), 10) || 0) + 1;
+          localStorage.setItem(LOCAL_COUNTER_KEY, String(next));
+        } catch {
+          memoryCounter += 1;
+          next = memoryCounter;
+        }
+        return formatPassId(next);
+      }
+
+      // Records the registration and returns the sequential pass ID from the sheet, or "" on any failure.
+      async function registerWithSheet(data) {
+        const payload = {
+          name: data.name,
+          phone: data.phone,
+          district: data.district,
+          category: data.category,
+          participants: data.participants,
+          ...getTrackingParams()
+        };
+        const controller = window.AbortController ? new AbortController() : null;
+        const timer = controller ? window.setTimeout(() => controller.abort(), SHEET_TIMEOUT_MS) : 0;
+        try {
+          const response = await fetch(GOOGLE_SHEET_WEBHOOK_URL, {
+            method: "POST",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(payload),
+            redirect: "follow",
+            signal: controller ? controller.signal : undefined
+          });
+          if (!response.ok) return "";
+          const result = JSON.parse(await response.text());
+          const passId = result && typeof result.passId === "string" ? result.passId.trim() : "";
+          return result.status === "success" && PASS_ID_PATTERN.test(passId) ? passId : "";
+        } catch {
+          return "";
+        } finally {
+          window.clearTimeout(timer);
+        }
+      }
+
+      updatePassPreview();
+    })();
+  </script>
+</body>
+</html>
